@@ -42,20 +42,12 @@ Dunkles Design, das deine Bibliothek in den Vordergrund stellt: große Cover, Fa
 
 In zwei Minuten startklar.
 
-### Variante A – mit dem Repository (inkl. Updates)
-
 1. Lade die [Repository-ZIP](https://timmiotool.github.io/kodi-repo/repository.timmiotool/repository.timmiotool-1.0.2.zip) herunter.
 2. In Kodi: `Einstellungen › Add-ons › Aus ZIP-Datei installieren` und die Datei wählen (unbekannte Quellen ggf. erlauben).
 3. Dann `Aus Repository installieren › Timmiotool Repository › Oberfläche › Skin › Lumen`.
 4. Aktivieren unter `Einstellungen › Oberfläche › Skin`.
 
-### Variante B – nur die ZIP-Datei
-
-1. Lade die [Lumen-ZIP-Datei](https://timmiotool.github.io/#install) herunter.
-2. Unter `Einstellungen › Add-ons › Aus ZIP-Datei installieren` die Datei wählen.
-3. Unter `Einstellungen › Oberfläche › Skin` „Lumen“ aktivieren.
-
-Ohne Repository aktualisierst du von Hand.
+Updates kommen danach automatisch über das Repository.
 
 > Mehr zu Lumen – Ansichten, Player, Highlights und FAQ – auf der **[Lumen-Homepage](https://timmiotool.github.io/)**.
 
@@ -99,20 +91,12 @@ A dark design that puts your library centre stage: large posters, fanart and cle
 
 Ready in two minutes.
 
-**Option A – with the repository (updates included)**
-
 1. Download the [repository ZIP](https://timmiotool.github.io/kodi-repo/repository.timmiotool/repository.timmiotool-1.0.2.zip).
 2. In Kodi: `Settings › Add-ons › Install from zip file` and select the file (allow unknown sources if asked).
 3. Then `Install from repository › Timmiotool Repository › Look and feel › Skin › Lumen`.
 4. Activate under `Settings › Interface › Skin`.
 
-**Option B – ZIP only**
-
-1. Download the [Lumen ZIP file](https://timmiotool.github.io/#install).
-2. `Settings › Add-ons › Install from zip file` and pick the file.
-3. Activate under `Settings › Interface › Skin › “Lumen”`.
-
-Without the repository you update manually. Changelog: [skin.lumen/changelog.txt](skin.lumen/changelog.txt)
+Updates then arrive automatically through the repository. Changelog: [skin.lumen/changelog.txt](skin.lumen/changelog.txt)
 
 More about Lumen – views, players, highlights and FAQ – on the **[Lumen homepage](https://timmiotool.github.io/)**.
 
