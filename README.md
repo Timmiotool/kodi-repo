@@ -9,13 +9,6 @@
   <sub><a href="#english">English version below</a></sub>
 </p>
 
-<p align="center">
-  <a href="https://timmiotool.github.io/kodi-repo/repository.timmiotool/repository.timmiotool-1.0.2.zip"><img src="https://img.shields.io/badge/Repository-ZIP%20herunterladen-30363d?style=flat-square" alt="Repository-ZIP herunterladen"></a>
-  <a href="https://timmiotool.github.io/"><img src="https://img.shields.io/badge/Lumen-Homepage-30363d?style=flat-square" alt="Lumen-Homepage"></a>
-  <img src="https://img.shields.io/badge/F%C3%BCr-Kodi-30363d?style=flat-square" alt="Für Kodi">
-  <img src="https://img.shields.io/badge/Sprachen-22-30363d?style=flat-square" alt="22 Sprachen">
-</p>
-
 ---
 
 ## Lumen – Cover und Fanart im Mittelpunkt
