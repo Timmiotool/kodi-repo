@@ -42,6 +42,19 @@ Dunkles Design, das deine Bibliothek in den Vordergrund stellt: große Cover, Fa
 
 In zwei Minuten startklar.
 
+### Über die Adresse – direkt in Kodi, ohne Download
+
+1. Unbekannte Quellen erlauben: `Einstellungen › System › Add-ons › Unbekannte Quellen`.
+2. `Einstellungen › Dateimanager › Quelle hinzufügen`, diese Adresse eintragen und als Namen z. B. `timmiotool` vergeben:
+   ```
+   https://timmiotool.github.io/kodi-repo/
+   ```
+3. `Einstellungen › Add-ons › Aus ZIP-Datei installieren › timmiotool › repository.timmiotool` und die ZIP-Datei wählen.
+4. Dann `Aus Repository installieren › Timmiotool Repository › Oberfläche › Skin › Lumen`.
+5. Aktivieren unter `Einstellungen › Oberfläche › Skin`.
+
+### Mit der Repository-ZIP
+
 1. Lade die [Repository-ZIP](https://timmiotool.github.io/kodi-repo/repository.timmiotool/repository.timmiotool-1.0.2.zip) herunter.
 2. In Kodi: `Einstellungen › Add-ons › Aus ZIP-Datei installieren` und die Datei wählen (unbekannte Quellen ggf. erlauben).
 3. Dann `Aus Repository installieren › Timmiotool Repository › Oberfläche › Skin › Lumen`.
@@ -90,6 +103,19 @@ A dark design that puts your library centre stage: large posters, fanart and cle
 ### Installation
 
 Ready in two minutes.
+
+**Via the URL – directly in Kodi, no download**
+
+1. Allow unknown sources: `Settings › System › Add-ons › Unknown sources`.
+2. `Settings › File manager › Add source`, enter this address and name it e.g. `timmiotool`:
+   ```
+   https://timmiotool.github.io/kodi-repo/
+   ```
+3. `Settings › Add-ons › Install from zip file › timmiotool › repository.timmiotool` and pick the ZIP file.
+4. Then `Install from repository › Timmiotool Repository › Look and feel › Skin › Lumen`.
+5. Activate under `Settings › Interface › Skin`.
+
+**With the repository ZIP**
 
 1. Download the [repository ZIP](https://timmiotool.github.io/kodi-repo/repository.timmiotool/repository.timmiotool-1.0.2.zip).
 2. In Kodi: `Settings › Add-ons › Install from zip file` and select the file (allow unknown sources if asked).
