@@ -1,0 +1,351 @@
+1.7.40
+- Aenderung: Stream-Infoseite (Filme und Serien): Die Buttons sind je nach Sprache unterschiedlich breit (600 bis 760 Pixel, Deutsch 640, Englisch 680), passend zum laengsten Text der jeweiligen Sprache; der Fortschrittsbalken bleibt rechtsbuendig im Button
+- Aenderung: Filmografie aus dem Internet: Der Stern vor der Bewertung ist weiss statt gelb
+- Aenderung: Neue Screenshots in der Add-on-Beschreibung: Filmografie-Seite und Info-Seite mit markiertem "Fortsetzen" samt Fortschrittsbalken
+
+1.7.39
+- Aenderung: Stream-Infoseite (Filme und Serien): Die Buttons sind breiter (760 statt 580 Pixel), damit lange Texte wie "Staffel 29: Folge 14 fortsetzen" in allen Sprachen vollstaendig vor den Fortschrittsbalken passen
+- Aenderung: Neue Screenshots in der Add-on-Beschreibung: Schauspieler-Popup mit dem Button "Filmografie aus dem Internet" und neuer Screenshot der Filmografie-Seite
+
+1.7.38
+- Neu: Stream-Infoseite (Filme und Serien): Ist der Button "Fortsetzen" markiert, zeigt ein roter Fortschrittsbalken rechts im Button, wie viel schon gesehen wurde
+- Neu: Option "Fortschrittsbalken am Fortsetzen-Button" (Informationen & Markierungen > Balken), standardmaessig an
+
+1.7.37
+- Aenderung: Schriftart um Arabisch/Persisch, Hindi (Devanagari), Bengali, Punjabi (Gurmukhi), Gujarati, Tamil, Telugu, Kannada, Malayalam, Thai und Georgisch erweitert: Namen und Texte in diesen Schriften (z. B. Darstellernamen von TMDb) erscheinen jetzt statt als Kaestchen
+
+1.7.36
+- Aenderung: Filmografie aus dem Internet: Nach einem Trailer oeffnen sich Schauspieler-Popup und Filmografie wieder, der Fokus steht auf dem Film, dessen Trailer lief
+
+1.7.35
+- Fix: Zifferneingabe: Bei IP-Adressen (z. B. Nameserver) wurde nur der gerade bearbeitete Zahlenblock angezeigt; jetzt ist die ganze Adresse zu sehen, die uebrigen Bloecke gedimmt
+
+1.7.34
+- Aenderung: Filmografie aus dem Internet: Bei Titeln aus der eigenen Bibliothek kommt jetzt auch die Handlung immer aus der Bibliothek (wie das Cover); die Handlung aus dem Internet erscheint nur noch, wenn in der Bibliothek keine eingetragen ist
+
+1.7.33
+- Aenderung: Filmografie aus dem Internet: Titel aus der eigenen Bibliothek zeigen ihr lokales Cover statt des Posters aus dem Internet; fehlt die Handlung aus dem Internet, wird die Handlung aus der Bibliothek angezeigt
+
+1.7.32
+- Neu: Schauspieler-Popup: Button "Filmografie aus dem Internet" oeffnet eine Seite mit weiteren Filmen und Serien des Schauspielers (Poster, Jahr, Film/Serie, Rolle, Bewertung, Handlung); mit TMDb-Schluessel kommen die Daten von TMDb, ohne Schluessel von Wikidata und Wikipedia; Titel aus der eigenen Bibliothek sind mit einem Haken markiert und lassen sich mit "In Bibliothek oeffnen" direkt aufrufen (Film: Info-Seite, Serie: Staffeln), ausserdem gibt es einen Trailer-Button
+- Aenderung: Option "Info-Ansicht: Schauspieler-Infos aus dem Internet" (vorher "von Wikipedia") schaltet auch den Filmografie-Button; Beschreibung angepasst, Texte in allen 22 Sprachen
+- Aenderung: Der TMDb-Schluessel laesst sich jetzt immer eintragen (auch bei der Trailer-Quelle YouTube-Suche), da ihn auch die Filmografie nutzt; Beschreibung angepasst
+- Fix: Schauspieler-Popup: Die Kurzbiografie scrollte immer automatisch, auch wenn das automatische Scrollen in den Optionen ausgeschaltet ist
+- Aenderung: Changelog: Version 1.7.01 ist als "Release 1.7.01" gekennzeichnet
+
+1.7.31
+- Aenderung: Standardwert der Option "Markierungen auch im Bild anzeigen" ist jetzt aus (Erstinstallation und Zuruecksetzen): Gesehen- und Halbkreis-Markierungen stehen standardmaessig nur am Zeilenende, die Symbole im Bild lassen sich in der Konfiguration einschalten; FAQ-Text angepasst
+- Aenderung: Neue Screenshots in der Addon-Beschreibung (Startseite mit neuer Menueleiste, Info- und Lumen-Ansicht)
+
+1.7.30
+- Neu: Hauptmenue der Startseite: Die Menueleiste nutzt nur noch den Platz bis ca. zur rechten Seite (x=1830) und zeigt nur ganze Buttons an; passen nicht alle Eintraege, sind die uebrigen ausgeblendet und werden mit den Cursortasten bzw. der Fernbedienung (links/rechts am Rand der Leiste) eingeblendet; die Buttons stehen mittig
+- Neu: Option "Menueleiste: Suchlupe bleibt vorn stehen, wenn die Leiste scrollt" (Menue-Reihenfolge): Die Suchlupe steht beim Scrollen immer vorn bei den Buttons; aus = Lupe scrollt wie ein normaler Button mit; Text in allen 22 Sprachen, Zuruecksetzen beruecksichtigt die Option
+- Aenderung: Abhaengigkeit inputstream.adaptive (Mindestversion 21.0.0) ergaenzt; wird bei der Installation automatisch mitinstalliert
+- Aenderung: Markierungen (gesehen, begonnen) in Listen, Banner-Ansichten, Info-Ansicht und Dateilisten stehen jetzt immer am Zeilenende (hinter Bewertung, Episoden, Datum bzw. Groesse), in allen Ansichten an gleicher Stelle; Dateilisten zeigen sie hinter dem Datum, auch in der Banner-Ansicht
+- Aenderung: Neues Symbol fuer begonnene Titel (gefuellter Halbkreis ohne dunklen Rand), Gesehen- und Halbkreis-Symbol gleich gross (24 px) und mittig zur Textzeile; in der Info-Ansicht sind die Symbole im Vorschaubild kleiner
+- Neu: Lumen-Ansicht zeigt die Markierungen auch bei Dateien und am grossen Poster der Karte; Banner-Ansicht zeigt sie im Bild
+- Aenderung: Option "Markierungen neben der Bewertung anzeigen" ersetzt durch "Markierungen auch im Bild anzeigen" (Standard: an; wirkt nur in Liste, Info und Banner; aus = Markierungen nur am Zeilenende); Hilfetext gekuerzt, Text in allen 22 Sprachen, Zuruecksetzen beruecksichtigt die Option
+
+1.7.29
+- Aenderung: Klassische Info-Seite: Steht "Fortsetzen" zur Verfuegung, ist es jetzt die erste Taste vor "Abspielen" und beim Oeffnen der Seite markiert (ohne Fortsetzen-Punkt bleibt "Abspielen" vorn)
+
+1.7.28
+- Aenderung: Info-Ansicht fuer Serien, Staffeln und Folgen: Die Umrandung (Karte) um das Detailfeld rechts ist entfernt, der Beschreibungstext endet auf Hoehe des Covers
+- Fehler behoben: Startseite Weiter ansehen (Serien): Ein Klick auf eine Folge oeffnet die Serien-Infoseite jetzt mit genau dieser Folge (Abspielen bzw. Fortsetzen) statt immer mit der zuletzt gespielten Folge der Serie
+
+1.7.27
+- Neu: Ansicht "Stream Classic" fuer Serien, Staffeln und Folgen: Titelreihe im Stream-Look wie bei Filmen; ein Klick auf eine Serie oeffnet direkt die Staffel-Reihe, ein Klick auf eine Staffel die Folgen als breite Vorschaubilder (ohne Serien-Infoseite dazwischen)
+- Neu: "Stream Classic" ist beim Ansicht-Button der Listen und in den Optionen unter Ansichten & Listen > Standardansicht fuer Serien, Staffeln und Folgen waehlbar (jede Ebene einzeln); Bilder- und Buchstaben-Einstellungen teilt sie mit der Stream-Ansicht
+- Neu: Text "Stream Classic" in allen 22 Sprachen
+- Aenderung: Standardwert der Option Info-Ansicht: Bewertungsdesign ist jetzt Design 5 (Zahl mit fuenf Sternen); gilt fuer neue Installationen und Zuruecksetzen
+- Neu: Zwei neue Screenshots (Stream Classic) in der Add-on-Beschreibung; Screenshots der Info-Seiten und des Schauspieler-Popups zeigen das Bewertungsdesign 5
+
+1.7.26
+- Aenderung: Info-Seite (Stream): Steht "Fortsetzen" zur Verfuegung, ist es jetzt die erste Taste und "Abspielen" die zweite; beim Oeffnen der Seite ist "Fortsetzen" markiert (ohne Fortsetzen-Punkt bleibt "Abspielen" oben und markiert)
+- Fehler behoben: Info-Seite im Player: Die Schauspieler waren mit der Fernbedienung bzw. den Cursortasten nicht erreichbar, wenn der Handlungstext kurz war (die Bildlaufleiste nahm keinen Fokus an)
+- Aenderung: Info-Seite im Player: Beim Oeffnen ist kein Schauspieler markiert; die Markierung erscheint erst mit der ersten Cursortaste (Runter, Links oder Rechts markiert den ersten Schauspieler)
+
+1.7.25
+- Neu: Option "Info-Ansicht: Bewertungsdesign" (Lumen Konfiguration > Informationen & Markierungen > Reiter "Ansichten"): Die Bewertung unter dem Poster gibt es jetzt in fuenf Ansichten - 1 Ring mit der Zahl, 2 Chip mit Stern ("8.4 / 10"), 3 Zahl mit Balken, 4 zehn Segmente (Voreinstellung), 5 Zahl mit fuenf weissen Sternen; ein Klick wechselt zur naechsten Ansicht. Der Wert ist Teil der Standardwerte und wird beim Zuruecksetzen auf Ansicht 4 gestellt. Die Texte gibt es in allen 22 Sprachen
+- Neu: Info-Seite im Player: Die Schauspieler lassen sich anwaehlen (Taste Runter aus dem Handlungstext, dann Links/Rechts); ein Klick oeffnet das Schauspieler-Popup mit Kurzbiografie und "Weitere Titel mit ..." wie auf der Stream-Info-Seite; "Weitere Titel" schliesst die Player-Info und zeigt die Bibliothek gefiltert nach dem Schauspieler (bei Serienfolgen in den Serien)
+- Fehler behoben: Info-Seite (Stream und klassisch): Solange das Schauspieler-Popup offen war, zeigten die Chips fuer Audio- und Untertitelsprachen nur die erste Sprache (z. B. "Deutsch" statt "Deutsch, Englisch"); die Sprachlisten bleiben jetzt erhalten
+- Fehler behoben: Info-Seite: Nach dem Schliessen des Schauspieler-Popups verschwanden die Sprach-Chips kurz; sie bleiben jetzt durchgehend stehen
+- Aenderung: Standardwerte der Erstinstallation und von "Zuruecksetzen" mit den aktuellen Einstellungen des Referenzsystems abgeglichen (neu: Bewertungsdesign = Ansicht 4)
+- Aenderung: Standardansicht fuer Filme und Serien ist jetzt "Stream" (bisher Lumen); gilt fuer die Erstinstallation und beim Zuruecksetzen der Ansichten
+- Aenderung: Lumen Anleitung (FAQ) mit der neuen Option und neuen Bildern der Info-Seiten
+
+1.7.24
+- Neu: Die Bewertung unter dem Poster (Info-Seiten und Serien-Seite) wird jetzt als zehn kleine Segmente mit der Zahl darueber angezeigt statt als fuenf Sterne; kleiner und passender zum Skin
+- Aenderung: Klassische Info-Seite im Stil der Stream-Info-Seite neu gestaltet: Titel bzw. Clearlogo, Infozeile, Handlung, Besetzung mit bis zu sechs Portraets, die Tasten in einer Reihe mittig unter der Besetzung (Unterkante auf Hoehe des Covers), Cover mit Bewertung rechts
+- Neu: Klassische Info-Seite: Die Schauspieler lassen sich anwaehlen; ein Klick oeffnet das Schauspieler-Popup mit Kurzbiografie (Wikipedia) und "Weitere Titel" wie bei der Stream-Info-Seite
+- Aenderung: Klassische Info-Seite: die Tasten "Fanart waehlen", "Regie" und "Versionen" sowie die zusaetzlichen Chip-Zeilen wurden entfernt
+- Aenderung: Die Option "Klassische Info-Seite (statt Stream-Info-Seite)" heisst jetzt "Klassische Info-Seite" und steht unter Lumen Konfiguration > Informationen & Markierungen > Reiter "Ansichten" (vorher bei Ansichten & Listen)
+- Aenderung: Die fuenf Optionen "Stream-Ansicht: ..." (Clearlogo Filme, Clearlogo Serien, Info-Seite bei Serien, Bewertung unter dem Poster, Schauspieler-Infos von Wikipedia) heissen jetzt "Info-Ansicht: ..." (in allen 22 Sprachen)
+- Aenderung: Info-Seite im Player neu gestaltet: Besetzung unter der Handlung (sechs Portraets mit Name und Rolle, sonst als Namensliste), Fakten links darunter, die Chips stehen in einer einzigen Reihe ganz unten; passen nicht alle hinein, werden die letzten ausgeblendet
+- Aenderung: Standardwerte der Erstinstallation und von "Zuruecksetzen" aktualisiert: "Info-Ansicht: Clearlogo (Filme)" ist jetzt standardmaessig an (Clearlogo statt Titeltext bei Filmen)
+- Aenderung: Neue Screenshots im Addon-Verzeichnis (Info-Seite, Serien-Seite, Details, Schauspieler-Popup mit Wikipedia-Text)
+
+1.7.23
+- Fehler behoben: Staffellisten (Stream-Ansicht, Staffelseite einer Serie, und die Ansichten mit Staffeln) zeigten bei Serien, deren Scraper den Staffelnamen englisch gespeichert hat, "Season 1" statt "Staffel 1"; die Staffeln heissen jetzt immer "Staffel N" bzw. in der jeweiligen Sprache des Skins (z. B. "Season N" bei Englisch), "Alle Staffeln" und Specials bleiben unveraendert
+
+1.7.22
+- Neu: Option "Bild beim Markieren zoomen" (Skin-Einstellungen, bei den Markierungen in Ansichten): Das markierte Bild wird innerhalb des weissen Rahmens leicht vergroessert; Text und Beschriftung bleiben unveraendert. Standardmaessig an, jederzeit abschaltbar (wird auch beim Zuruecksetzen der Einstellungen beruecksichtigt)
+- Aenderung: Alle Ansichten (Poster, Poster klein, Quadrat, breite Karten, Musik-Band, Musik-Rund, Lumen, Musik-Regal, Stream, Stream Musik) und Startseiten-Karten: Der Zoom wirkt nur noch auf das Bild innerhalb der Markierung, nicht mehr auf die ganze Karte samt Text
+- Aenderung: Stream-Ansicht, Detailseite von Filmen und Serien: Die Rollen unter den Schauspielern laufen nicht mehr als Lauftext, lange Rollen werden mit ... am Ende gekuerzt dargestellt
+
+1.7.21
+- Aenderung: Alle Ansichten und Startseiten-Karten: Beim Markieren eines Mediums wird das Bild nicht mehr vergroessert (kein Zoom-Effekt), es wird nur noch durch den Rahmen markiert
+- Aenderung: Stream, Zeilenansicht mit Info, Banner, Musik-Band, Musik-Rund, Spalten-Titelliste und TV-Programm: Der Text eines markierten Eintrags wird nicht mehr fett, sondern nur weiss dargestellt
+- Fehler behoben: Beschriftung markierter Medien steht auf gleicher Hoehe wie bei den anderen (Poster, Poster klein, Quadrat, breite Karten, Musik-Band, Stream); bei den breiten Karten der Startseite (z. B. Neue Episoden) wurde die zweite Zeile mit Unterlaengen wie dem g abgeschnitten
+
+1.7.20
+- Fehler behoben: Stream-Ansicht, Detailseite von Serien (Kodi 21): Nach dem Oeffnen des Schauspieler-Popups sprang die Seite im Hintergrund auf die Info-Seite zurueck und liess sich nicht mehr bedienen; nach dem Schliessen des Popups bleibt die Detailseite jetzt stehen und der Fokus liegt wieder auf dem Schauspieler
+
+1.7.19
+- Aenderung: Stream-Ansicht, Info-Seite von Serien: Die Besetzungszeile unter der Beschreibung wurde entfernt (die Besetzung steht weiterhin auf der Informationen-Seite)
+- Aenderung: Addon-Informationen: Screenshot der Serien-Info-Seite neu aufgenommen
+
+1.7.18
+- Aenderung: Addon-Informationen: neue Screenshots der Info- und Detailseiten von Filmen und Serien (mit Bewertungssternen) sowie des Schauspieler-Popups
+
+1.7.17
+- Fehler behoben: Stream-Ansicht, Detailseite von Filmen und Serien: Lange Rollennamen unter den Schauspielern laufen nicht mehr in den Zurueck-Button; die Rolle steht jetzt in einer Zeile und laeuft bei Bedarf als Lauftext
+
+1.7.16
+- Aenderung: Stream-Ansicht, Detailseite (Informationen) von Filmen und Serien: Titel bzw. Clearlogo und Infozeile haben jetzt dieselbe Groesse und Position wie auf der Info-Seite, damit beim Wechsel nichts springt; die Handlung beginnt entsprechend etwas tiefer
+
+1.7.15
+- Aenderung: Stream-Ansicht, Info- und Detailseiten von Filmen und Serien: Die Chips (Laufzeit, Aufloesung, Ton, Sprachen, Bewertung) stehen jetzt ganz unten auf gleicher Hoehe, die Handlung hat dadurch mehr Platz
+- Neu: Stream-Ansicht, Infoseite von Serien: Neuer Zurueck-Button unter "Zu Favoriten hinzufuegen"
+
+1.7.14
+- Neu: Stream-Ansicht, Detailseite von Serien: Die Besetzung ist anwaehlbar und oeffnet wie bei Filmen das Schauspieler-Popup (Foto, Name, Rolle, Infos von Wikipedia, "Weitere Titel mit ..." zeigt alle Serien der Bibliothek mit diesem Schauspieler)
+- Aenderung: Detailseite von Serien: Die Ueberschrift "Besetzung" sitzt etwas hoeher, damit die Markierung der Schauspieler nicht hineinlaeuft
+
+1.7.13
+- Neu: Stream-Ansicht: Die Bewertung unter dem Poster wird als fuenf Sterne (in Viertelschritten gefuellt) mit der Zahl darunter dargestellt, auf der Info-Seite und Detailseite von Filmen und auf der Serien-Info-Seite; weiterhin mit der Option "Stream-Ansicht: Bewertung unter dem Poster" abschaltbar
+- Neu: Stream-Ansicht, Detailseite von Filmen und Serien: Die Besetzung ist anwaehlbar; ein Klick oeffnet ein Popup mit grossem Foto, Name und Rolle sowie den Buttons "Weitere Titel mit ..." (zeigt alle Filme bzw. Serien der Bibliothek mit diesem Schauspieler) und "Schliessen"
+- Neu: Schauspieler-Popup zeigt Kurzbiografie, Beschreibung, Geburtsdatum und -ort (mit Alter) bzw. Sterbedatum von Wikipedia/Wikidata in der Sprache des Skins (Rueckfall Englisch); Ergebnisse werden zwischengespeichert
+- Neu: Option "Stream-Ansicht: Schauspieler-Infos von Wikipedia" (Informationen & Markierungen > Ansichten) schaltet die Internetabfrage ein oder aus; standardmaessig an und in der Liste von "Alles zuruecksetzen"; Texte in allen 22 Sprachen
+- Aenderung: Standardwerte der Erstinstallation und von "Alles zuruecksetzen" neu aus den aktuellen Einstellungen erzeugt (u. a. Scroll-Geschwindigkeit Normal fuer Startseite und Oberflaeche); Ansichten fuer neue und zurueckgesetzte Listen um Filme nach Genre und nach Jahr erweitert
+- Aenderung: Detailseite: Die Ueberschrift "Besetzung" sitzt etwas hoeher, damit die Markierung der Schauspieler nicht hineinlaeuft
+
+1.7.12
+- Neu: Stream-Ansicht: Info-Seite und Detailseite von Filmen zeigen die Bewertung wieder als Chip (Informationen & Markierungen > Info-Chips > Info-Seite > Bewertung); bisher fehlte der Chip dort
+- Neu: Stream-Ansicht: Die Bewertung steht als Zahl unter dem Poster, auf der Info-Seite und der Detailseite von Filmen sowie auf der Serien-Info-Seite
+- Neu: Option "Stream-Ansicht: Bewertung unter dem Poster" (Informationen & Markierungen > Ansichten) schaltet nur diese Anzeige ein oder aus; standardmaessig an und in der Liste von "Alles zuruecksetzen"; Texte in allen 22 Sprachen
+- Aenderung: Die Chips der Serien-Info-Seite (Aufloesung, Ton, Bewertung, Altersfreigabe) richten sich jetzt nach den Einstellungen unter Info-Chips > Info-Seite statt nach denen der Ansichten
+
+1.7.11
+- Neu: Stream-Ansicht: Beim Klick auf eine Serie (ueberall, wo man bisher direkt in die Staffeluebersicht kam, auch von der Startseite) erscheint zuerst eine Serien-Info-Seite mit Clearlogo oder Titel, Infozeile, Beschreibung, Besetzung, Chips (Aufloesung und Ton der angebotenen Folge, Bewertung, Altersfreigabe nach den Chip-Einstellungen), Poster und abgedunkeltem Hintergrund wie die Info-Ansicht der Filme
+- Neu: Serien-Info-Seite: Button zum Abspielen der zuletzt gespielten (Fortsetzen) bzw. der naechsten Folge, z. B. "Staffel 2: Folge 3 fortsetzen"
+- Neu: Serien-Info-Seite: Button "Weitere Folgen" fuehrt in die bekannte Stream-Staffeluebersicht (bei Serien mit einer Staffel direkt in die Folgenliste)
+- Neu: Serien-Info-Seite: Button "Trailer" (nach dem Trailer geht es zurueck auf die Seite) und Button "Zu Favoriten hinzufuegen" bzw. "Aus Favoriten entfernen"
+- Neu: Serien-Info-Seite: Button "Informationen" mit Detailseite (Handlung, Chips, Genre, Studio, Zuletzt gesehen, Besetzung mit Fotos), "Zurueck" fuehrt zur Info-Seite
+- Neu: Option "Stream-Ansicht: Info-Seite bei Serien" (Informationen & Markierungen > Ansichten), standardmaessig an und in der Liste von "Alles zuruecksetzen"; Texte in allen 22 Sprachen
+- Neu: Stream-Ansicht Staffelseite: Das Clearlogo der Serie steht oben links anstelle des Titels (ueber die vorhandene Clearlogo-Option der Stream-Ansicht abschaltbar, dann wird der Titel angezeigt); die Staffelliste hat dadurch mehr Platz
+- Neu: Chips bei Serien in den Ansichten (Info, Wand, Kleine Poster, Poster Wall, Lumen, Banner, Stream u. a.): Aufloesung, Ton und Sprachen der Folge, die die Serien-Info-Seite anbietet (bisher nur Bewertung und Altersfreigabe)
+- Fehler behoben: Trailer-Button bei Serien auf Kodi 21: Es wurde ein falscher oder gar kein Trailer abgespielt, weil die Serien-Abfrage mit dem Feld "Trailer" dort fehlschlug und stattdessen der Titel eines beliebigen Listeneintrags gesucht wurde
+- Fehler behoben: Serien mit nur einer Staffel: Die Serien-Info-Seite blieb auf Kodi 21 schwarz (der Pfad der Serie wurde nicht erkannt); ausserdem versucht die Seite es jetzt erneut, wenn die Bibliothek direkt nach dem Start noch keine Daten liefert
+- Aenderung: Beim Start des Trailers wird nicht mehr doppelt in den Vollbildmodus geschaltet (konnte das Player-Menue oeffnen)
+- Aenderung: Die Standardwerte fuer Installation und "Alles zuruecksetzen" wurden mit den aktuellen Einstellungen des Testsystems aktualisiert (Laufschrift der Startseite: Mittel)
+
+1.7.10
+- Fehler behoben: Trailer von der Startseite: Wenn ein Trailer, der aus der Info-Ansicht (Mehr) gestartet wurde, endet oder beendet wird, oeffnet sich die Info-Ansicht wieder zuverlaessig (vorher blieb man teilweise auf der Startseite, weil die Info-Taste zu frueh gesendet wurde und verloren ging; jetzt wird kurz gewartet, geprueft und bei Bedarf wiederholt)
+- Neu: Stream-Ansicht: Rechts von einer Staffel springt auf die zuletzt abgespielte Folge dieser Staffel, wenn sie nur teilweise gesehen ist; ist die Staffel komplett gesehen oder wurde nichts abgespielt, liegt der Fokus auf Folge 1 (gilt auch beim Klick auf eine Staffel)
+
+1.7.09
+- Neu: Einstellungen (Hauptfenster): Beim Wechsel zwischen den beiden Kachelbloecken bleibt die Spalte erhalten; Runter und Hoch landen direkt unter bzw. ueber der aktuellen Kachel statt in der ersten Spalte
+
+1.7.08
+- Neu: Alle Listen, die von oben nach unten gescrollt werden (Bibliotheks-Ansichten Liste, Poster, Wand usw., Musik-Ansichten, Spalten, Stream-Listen, Spiele-Ansichten, Favoriten, Wiedergabeliste, Suche, Dateimanager, Ereignisprotokoll): Am letzten Eintrag bleibt die Liste jetzt stehen statt sofort wieder oben zu beginnen; erst ein erneuter Druck auf Runter nach einer kurzen Pause springt zum ersten Eintrag (bei gehaltener Taste springt die Liste nie versehentlich nach oben)
+- Hinweis: Listen, die nur nach links und rechts gescrollt werden (Zeilen-Ansichten, Cover-Reihe der Stream-Ansicht), laufen unveraendert im Kreis
+- Neu: LibreELEC-Einstellungen: In den Reitern fuehrt Runter am letzten Eintrag jetzt zu den Buttons Speichern und Abbrechen (bisher nur ueber Rechts); Hoch von den Buttons fuehrt zurueck in die Liste des aktuellen Reiters
+
+1.7.07
+- Fehler behoben: LibreELEC-Einstellungen (Add-on service.libreelec.settings): Der Text in den Buttons Speichern und Abbrechen sass am oberen Rand statt mittig; Lumen bringt dafuer jetzt eine eigene Fassung des Fensters (Hauptfenster und Einrichtungsassistent) mit vertikal zentriertem Button-Text mit (die Bilder des Fensters liegen mit dem Praefix lele_ im Media-Ordner)
+
+1.7.06
+- Neu: Startseite: Neue Option "Geschwindigkeit der Laufschrift" (Normal / Mittel / Langsam) unter Startseite > Darstellung, direkt unter "Lauftext in den Widgets"; eine langsamere Laufschrift wirkt auf schwachen Geraeten wie einem Raspberry Pi fluessiger (gilt nur bei eingeschaltetem Lauftext; betrifft die Untertitel-Laufschrift und das zeilenweise Scrollen der Titel unter den Postern)
+- Neu: Ansichten & Listen > Texte: Neue Option "Geschwindigkeit der Laufschrift in Ansichten" (Normal / Mittel / Langsam) fuer Titel und andere lange Texte in den Bibliotheks-Ansichten (Poster, Wand, Banner, Musik, Stream, Spalten usw.); Startseite und Ansichten lassen sich so getrennt einstellen
+- Aenderung: "Alles zuruecksetzen" stellt beide Geschwindigkeiten wieder auf Normal; die neuen Texte sind in allen 22 Sprachen vorhanden
+
+1.7.05
+- Neu: Musik-Ansicht Spalten: Ein zweiter Klick auf den Titel, der gerade abgespielt wird, beendet die Wiedergabe (ein Klick auf einen anderen Titel spielt das Album ab diesem Titel ab, wie bisher)
+
+1.7.04
+- Neu: Musik-Ansicht Spalten: Der Titel, der gerade abgespielt wird, ist in der Titelspalte gekennzeichnet: kleines Play-Symbol statt der Tracknummer und fetter Text in der Akzentfarbe (auf dem markierten Eintrag schwarz auf Weiss)
+
+1.7.03
+- Aenderung: Musik-Ansicht Spalten: Die Zaehler stehen jetzt in den Ueberschriften der Spalten (Interpreten (3/1580), Alben (1/6), Titel (1/7)); die Zaehlerzeile oben links entfaellt in dieser Ansicht
+- Fehler behoben: Spalten: Beim Wechsel zu einem anderen Album oder Interpreten blieb in der Alben- und Titelspalte die Position des vorherigen Eintrags markiert (z.B. Track 3); jetzt steht die Markierung wieder auf dem ersten Eintrag
+- Neu: Spalten: Spielt gerade ein Titel des angezeigten Albums, ist er in der Titelspalte markiert
+- Aenderung: Add-on-Information: Der Fokusrahmen der Screenshots ist schmaler
+- Aenderung: Die Screenshots der Add-on-Information zeigen die Ansicht Spalten mit den neuen Zaehlern
+
+1.7.02
+- Aenderung: Musik-Ansicht Lumen Musik: Die Info-Chips (Bewertung, Jahr, Genre, Dauer, Wiedergaben, Hinzugefuegt, Albumtyp) stehen jetzt unten an derselben Position wie in den anderen Ansichten; die Karte ist etwas kuerzer mit groesserem Cover, das Cover-Band rueckt nach oben
+- Aenderung: Musik-Ansicht Regal: Die Info-Chips stehen unten links an der Position der anderen Ansichten statt mittig unter dem Titel
+- Aenderung: Die Screenshots der Add-on-Information zeigen die Ansicht Lumen Musik mit den neuen Chips
+
+1.7.01 - Release 1.7.01
+- Neu: Musik-Ansicht Spalten (Interpretenliste): Interpreten, Alben und Titel stehen nebeneinander auf einer Seite; die Alben folgen dem markierten Interpreten, die Titel dem markierten Album (die Listen laden erst nach einer kurzen Pause nach, damit schnelles Scrollen nicht stoert). Ein Klick auf einen Titel spielt das Album ab diesem Titel, sodass im Player zum naechsten Titel gewechselt werden kann
+- Neu: Spalten: Zaehler oben, Info-Chips unten (Titel bzw. Album) an der Position der anderen Ansichten, eigene Scrollleiste je Spalte, Sortier-Knoepfe und Buchstaben-Knopf ausgegraut
+- Neu: Spalten ist in den Optionen unter Ansichten & Listen > Standardansicht > Interpreten waehlbar (ueber OK nach Stream)
+- Aenderung: Lumen-Ansicht: Die Info-Chips stehen jetzt unten an derselben Position wie in den anderen Ansichten; die Karte ist etwas kuerzer und die Beschreibung hat mehr Platz
+- Aenderung: Poster-Wall-Ansicht: Die Info-Chips stehen in einer Zeile ueber die volle Breite (sie brachen bei vielen Sprachen in eine zweite Zeile um)
+- Aenderung: Standardwerte fuer Installation und Zuruecksetzen vom Referenzsystem aktualisiert (u.a. Standardansicht Interpreten: Spalten, Menue Musik: Interpreten, Ansichten fuer neue Listen)
+- Aenderung: Die Screenshots der Add-on-Information zeigen die Lumen-Ansicht neu und die neue Ansicht Spalten
+
+1.6.22
+- Aenderung: Info-Ansicht (Filme und Serien): Die Info-Chips stehen jetzt unten, an derselben Position wie in den anderen Ansichten; die Liste endet auf derselben Hoehe, sodass der Abstand zwischen Medien und Chips ueberall gleich ist
+- Aenderung: Info-Ansicht (Filme): Titel und Jahr/Genre ruecken nach oben; im Platz der Chips stehen jetzt Regie, Drehbuch, Land und Studio
+- Aenderung: Info-Ansicht (Serien): Der Platz der Chips wird fuer die Beschreibung genutzt (bei Serien neben dem Poster, bei Folgen direkt unter der Titelzeile mit deutlich mehr Platz)
+- Aenderung: Info-Ansicht (Musik): Die Chips stehen unten wie in den anderen Ansichten; Jahr, Genre, Track usw. ruecken nach oben, und die Liste endet auf derselben Hoehe
+- Aenderung: Stream-Ansicht (Filme, Serien und Musik): Die Info-Chips stehen unten, an derselben Position wie in den anderen Ansichten; die Kachelreihe liegt dafuer etwas hoeher
+- Aenderung: Die Screenshots der Info-Ansicht und der Stream-Ansicht (Filme und Musik) in der Add-on-Information wurden neu aufgenommen
+
+1.6.21
+- Aenderung: Der Screenshot der Stream-Ansicht (Filme) in der Add-on-Information wurde neu aufgenommen; die Fokus-Umrandung ist jetzt so duenn wie in der Ansicht selbst
+
+1.6.20
+- Fix: Addon-Uebersicht: Der Button Aktualisierung verfuegbar zaehlt nur noch die echten Add-on-Updates (nicht mehr die Eintraege Alle Aktualisierungen installieren und Nur automatische Aktualisierungen installieren) und wird ausgeblendet, sobald keine Updates mehr anstehen; die Zahl aktualisiert sich bei geoeffneter Uebersicht von selbst
+
+1.6.19
+- Fix: Stream-Ansicht, Staffelseite und Folgenseite (Serie mit einer Staffel): Die Info-Chips der markierten Folge liegen jetzt an exakt derselben Position wie in den anderen Ansichten (Poster, Liste usw.), und die Folgenliste endet auf derselben Hoehe wie dort, sodass der Abstand zwischen Medien und Chips ueberall gleich ist
+
+1.6.18
+- Fix: Stream-Ansicht, Staffelseite und Folgenseite (Serie mit einer Staffel): Die Info-Chips der markierten Folge haben jetzt den gleichen Abstand zur Folgenliste wie die Chips in der Poster-Ansicht
+
+1.6.17
+- Aenderung: Trailer-Suche (YouTube) optimiert: Treffer mit guter Bildqualitaet (1080p/4K) und mit Tonspur in der Such- bzw. Zweitsprache werden bevorzugt, Videos in Hochformat und mit schlechter Qualitaet abgewertet
+- Hinweis: Fuer die Trailer-Wiedergabe wird das YouTube-Add-on in Version 8 (Beta) empfohlen. Mit Version 7.4.4 und InputStream Adaptive koennen Ruckeln, Einfrieren nach wenigen Sekunden und Tonaussetzer oder -schleifen auftreten. Ursachen sind meist Aenderungen bei YouTube (Segmente werden mit HTTP 403 blockiert, wenn das Add-on einen nicht mehr akzeptierten Player-Client nutzt), Probleme im Zusammenspiel von MPEG-DASH und InputStream Adaptive (z.B. Codec-Wechsel VP9/AV1) sowie die automatische Anpassung der Bildwiederholrate bei 60-fps-Videos
+
+1.6.16
+- Aenderung: Stream-Info-Seite (Uebersicht): Die Info-Chips sind jetzt dieselben wie auf der Details-Seite, zusaetzlich mit Audio- und Untertitelsprache; sie lassen sich ueber die Optionen Info-Chips > Info-Seite waehlen
+
+1.6.15
+- Fix: Startseite: Kommt man von einer Serien- oder Folgenseite (z.B. aus Weiter ansehen - Serien) mit Zurueck auf die Startseite, liegt der Fokus wieder auf dem Eintrag und nicht mehr auf der Lupe
+
+1.6.14
+- Neu: Stream-Ansicht, Staffelseite und Folgenseite (Serie mit einer Staffel): Am unteren Bildrand stehen die Info-Chips der markierten Folge, dieselben wie in der Lumen-Ansicht (Dauer, Codec, Aufloesung, Audio, Audio- und Untertitelsprachen, Bewertung u.a.); sie erscheinen nur, wenn eine Folge markiert ist, und lassen sich ueber die Optionen Info-Chips > Ansichten ein- und ausschalten
+- Fix: Stream-Ansicht, Serien mit nur einer Staffel: Unter dem Clearlogo steht jetzt die Infozeile der Serie (Jahr, Genre) wie bei Serien mit mehreren Staffeln, nicht mehr die Zeile der markierten Folge
+- Fix: Info-Chips: Die Dauer wird bei Folgen, die in einer Staffel- oder Serienseite angezeigt werden, nicht mehr ausgeblendet
+
+1.6.13
+- Fix: Addon-Uebersicht: Der Button Aktualisierung verfuegbar verschwindet jetzt nach dem Aktualisieren (die Zahl kommt aus der Liste der offenen Aktualisierungen statt aus dem veralteten Zaehler)
+- Neu: Option Klassische Info-Seite (statt Stream-Info-Seite) bei den OK-Tasten-Optionen: Aus zeigt die Info-Seite im Stream-Stil, Ein die klassische Lumen-Info-Seite
+- Aenderung: OK-Taste (Startseite Filme, Startseite Serien, Bibliothek): Die Auswahl Stream gibt es nicht mehr, die Info-Seite wird im Stream-Stil angezeigt; vorhandene Einstellungen Stream werden auf Info-Seite umgestellt; Texte der Optionen in allen Sprachen angepasst
+- Fix: Startseite, Serien: Die Option Serien von der Startseite: Uebersicht oeffnen wirkt wieder (Klick oeffnet die Stream-Staffel- und Folgenuebersicht statt der Info-Seite)
+- Aenderung: Trailer-Suche (YouTube): Die besten Treffer werden auf der YouTube-Seite geprueft; Videos mit 1080p/4K und mit Tonspur in der Such- bzw. Zweitsprache werden bevorzugt, Hochformat-Videos abgewertet
+- Aenderung: Standardwerte fuer Installation und Zuruecksetzen vom Referenzsystem aktualisiert (u.a. Serien von der Startseite: Uebersicht oeffnen; Standardansicht fuer die Addon-Listen Aktualisierungen und Video-Addons)
+
+1.6.12
+- Aenderung: Trailer: Nach dem Abspielen (oder Stoppen) eines Trailers, der von einer Info-Seite gestartet wurde, oeffnet sich die Info-Seite des Mediums wieder
+
+1.6.11
+- Aenderung: Staffeluebersicht aller Ansichten (z.B. Poster, Info, Liste): Der ausgegraute Sortier-Button heisst jetzt ebenfalls Sortieren nach: Staffel (statt der Sortierung des Ordners, z.B. Titel)
+
+1.6.10
+- Aenderung: Trailer-Suche: Trailer mit guter Bildqualitaet werden bevorzugt (4K/UHD/HDR und HD in Titel oder YouTube-Kennzeichnung, Treffer des YouTube-HD-Filters; schlechte Qualitaet wie 480p wird abgewertet)
+
+1.6.09
+- Fix: Stream-Ansicht, Staffelseite: Die Folgenliste rechts ist jetzt immer nach Staffel und Folge sortiert (bei Sortierung nach Titel begann sie mit Staffel 2, und * Alle Staffeln sprang auf S2E1; nach oben zu Staffel 1 liess sich nicht scrollen)
+- Aenderung: Stream-Ansicht, Staffelseite: Der Sortier-Button ist ausgegraut und heisst Sortieren nach: Staffel (statt der Sortierung des Ordners, z.B. Titel)
+- Fix: Stream-Ansicht, Serien mit nur einer Staffel: Oberhalb der Folgen erscheint keine Zurueck-Kachel mehr; die Hoch-Taste auf der ersten Folge fuehrt direkt in die Kopfzeile
+- Aenderung: Stream-Ansicht, Serien mit nur einer Staffel: Der Sortier-Button ist wie bei Serien mit mehreren Staffeln ausgegraut und heisst Sortieren nach: Staffel
+
+1.6.08
+- Fix: Addon-Einstellungen: Zeilen mit Haken oder Schieberegler (z.B. YouTube, Fortgeschritten) werden nicht mehr vom Haken ueberdeckt; zu langer Text wird vor dem Element abgeschnitten und laeuft markiert als Lauftext
+- Fix: Addon-Einstellungen: Die Beschreibung unten wird nicht mehr abgeschnitten (zwei Zeilen, bei mehr Text automatisch scrollend)
+- Fix: Zahleneingabe (z.B. Bandbreite in Addon-Einstellungen): Der Zahlenblock zeigte statt der Ziffern Texte wie Bilder, Musik, Videos; jetzt sind es wieder die Ziffern 0 bis 9
+
+1.6.07
+- Aenderung: Startseite, Spielt jetzt: Der Button "Zum Player" hat im nicht markierten Zustand die gleiche graue Farbe wie "Pause"
+
+1.6.06
+- Fix: Stream-Ansicht (Musik, Songliste): ".." und die Schaltflaechen oben (Ansicht, Sortieren) sind mit den Pfeiltasten wieder erreichbar; die Liste springt nicht mehr zum ersten Track zurueck
+- Fix: Stream-Ansicht (Video und Musik): ".." ist wieder anwaehlbar, der erste Eintrag wird nur beim Oeffnen eines Ordners uebersprungen
+
+1.6.05
+- Aenderung: Standardwerte fuer Installation und Zuruecksetzen vom Referenzsystem aktualisiert (Standardansicht fuer sonstige Musik-Listen: Stream)
+- Aenderung: Stream-Info-Seite (Details): Chips stehen jetzt unter der Handlung, mit demselben Abstand wie in den anderen Ansichten
+- Aenderung: Info der Videoplayer: Chips stehen jetzt unter der Handlung, mit demselben Abstand wie in den anderen Ansichten
+
+1.6.04
+- Aenderung: Stream-Ansicht, Staffelseite: Positionen werden berechnet statt gesucht (schneller bei Serien mit vielen Folgen)
+- Aenderung: Stream-Ansicht: Scrollbalken entfernt
+- Aenderung: Stream-Ansicht: Markierungsrahmen der Kacheln duenner (wie auf der Startseite), Beschriftung der markierten Kachel mit mehr Abstand
+- Aenderung: Stream-Info-Seite: Abstand zwischen Handlung und Chips verkleinert
+
+1.6.03
+- Fix: Stream-Ansicht, Staffelseite: Fanart, Logo und Infozeile fehlten bei neu geoeffneten Serien (vor allem auf langsamen Geraeten wie Android TV)
+
+1.6.02
+- Neu: Zurueck-Button auf der Stream-Info-Seite
+- Neu: Optionen "Clearlogo (Filme)" und "Clearlogo (Serien)" fuer die Stream-Ansicht (Informationen & Markierungen > Ansichten); in der Kachelreihe steht immer der Titel als Text
+- Neu: Stream-Ansicht: Serien mit nur einer Staffel zeigen links immer "Alle Staffeln" und die Staffel, unabhaengig von der Kodi-Einstellung
+- Neu: Stream-Ansicht: lange Handlung in den Folgen scrollt automatisch (Option "Lange Handlung automatisch scrollen")
+- Neu: Die Option "Lange Handlung automatisch scrollen" gilt auch fuer Addon-Info, PVR-Radiotext und Games
+- Neu: Stream-Ansicht, Staffelseite: die markierte Staffel zeigt rechts ihre Folgen, ein Klick auf eine Staffel markiert die zuletzt gesehene Folge und oeffnet keine weitere Ansicht; links stehen wieder ".." (zurueck) und "* Alle Staffeln"
+- Aenderung: Stream-Ansicht: Laufzeit in den Folgenzeilen entfernt, mehr Platz fuer die Beschreibung, Staffelliste zeigt "Folgen" statt "Episoden"
+- Aenderung: Standardwerte fuer Installation und Zuruecksetzen sowie die Standard-Ansichten (auch einzelne Listen) aus dem Referenzsystem aktualisiert; "Jetzt auf alle Listen anwenden" stellt auch einzeln gewaehlte Ansichten um
+- Fix: Stream-Info, Detailseite: Studio wird nicht mehr abgeschnitten
+
+1.6.01 - Release 1.6
+- Neu: Ansicht Stream fuer Filme, Serien, Staffeln, Folgen und Musik; waehlbar unter Ansicht und als Standardansicht
+
+1.5.03
+- Fix: Texte ab ID 32000 werden wieder angezeigt
+
+1.5.02
+- Fix: GUI Fehler in Kodi 22 (Piers) behoben
+
+1.5.01 - Release 1.5
+- Kompatibilitaet mit Kodi 22 (Piers) hinzugefuegt
+
+1.4.01 - Release 1.4
+- Fix: Up Next: Der Balken laeuft in jedem Design jetzt gleichmaessig und zuverlaessig zurueck (Skin-Animation, startet sobald das Fenster sichtbar ist); die Zeit zaehlt gleichmaessig herunter
+- Fix: Up Next: Oeffnet sich das Fenster nicht, wird es einmal erneut geoeffnet; der Countdown startet erst, wenn es sichtbar ist
+- Fix: Spulen: Die Zielposition wird in allen Playern (Video und Musik) auf der Zeitleiste markiert, auch direkt nach dem Start eines Videos, als flache, dezente Marke
+- Fix: Die Option Markierung beim Spulen anzeigen gilt fuer alle Player; fuer Musik gibt es eine eigene Option
+- Fix: NAS-Platten aufwecken: Das Aufwecken startet erst, wenn die Startseite komplett geladen ist (die Cover werden nicht mehr gestoert)
+- Fix: Serien auf der Startseite: Auch Serien mit nur einer Staffel springen auf die zuletzt gespielte Folge
+- Fix: Eine Serie erneut von der Startseite oeffnen springt zuverlaessig auf die zuletzt gespielte Staffel
+- Fix: Zurueck von einer Serie auf die Startseite: Die Serie ist wieder markiert statt der Suche
+- Fix: Titelzeile der Bibliothek: Bei Listen mit dem Button 'Alle Filme' ist mehr vom Titel lesbar
+- Fix: Poster Wall: Die Chips beginnen links unter dem grossen Poster
+- Fix: Add-on-Info: Der Rahmen um die Screenshots wird nicht mehr abgeschnitten
+
+1.3.01 - Release 1.3
+- Trailer-Funktion: eigene Trailer-Suche mit YouTube oder TMDb
+- Kleinere Fehlerbehebungen
+
+1.2.01 - Release 1.2
+Ansichten und Startseite
+- Bibliotheksansichten: Lumen, Poster, Wand, Banner, Poster Wall, Liste und Info-Ansicht
+- Musikansichten: Lumen Musik, Rund, Regal
+- Startseite mit Detailbereich, Widget-Reihen und Up Next
+- Farben Weiss (Standard), Grau und Orange
+
+Player
+- Lumen Player 1-5 fuer Video, Live-TV und Musik, getrennt waehlbar
+- Up Next mit mehreren Designs, Clearlogo in allen Playern
+- Info-Chips mit Symbolen und Sprach-Chips, je Bereich waehlbar
+
+Lumen Konfiguration
+- Gruppen mit Reitern, Beschreibung zu jeder Option
+- Sicherung und Wiederherstellung, Alles zuruecksetzen
+- Bilder je Ansicht, eigene Menuepunkte, sortierbares Hauptmenue
+
+Sonstiges
+- 22 Sprachen
+- Optionale Spenden-Karte (ausblendbar)
+- Benoetigt Kodi 21 (Omega); Global Search, Artist Slideshow und YouTube werden automatisch mitinstalliert
+
+1.1.01 - Erstes stabiles Release
+
+Fruehere Versionen
+1.0.x - Entwicklungsversionen
+
+

@@ -1,0 +1,351 @@
+1.7.40
+- Change: Stream info page (films and series): the button width now depends on the language (600 to 760 pixels, German 640, English 680), matching the longest label of each language; the progress bar stays right-aligned in the button
+- Change: Filmography from the web: the star in front of the rating is white instead of yellow
+- Change: New screenshots in the add-on description: filmography page and info page with "Resume" highlighted, including the progress bar
+
+1.7.39
+- Change: Stream info page (films and series): the buttons are wider (760 instead of 580 pixels), so long labels such as "Season 29: episode 14 - resume" fit in front of the progress bar in all languages
+- Change: New screenshots in the add-on description: actor popup with the "Filmography from the web" button and a new screenshot of the filmography page
+
+1.7.38
+- New: Stream info page (films and series): when the Continue button is highlighted, a red progress bar at the right of the button shows how much has already been watched
+- New: option "Progress bar on the Continue button" (Information & markers > Bars), on by default
+
+1.7.37
+- Changed: font extended with Arabic/Persian, Hindi (Devanagari), Bengali, Punjabi (Gurmukhi), Gujarati, Tamil, Telugu, Kannada, Malayalam, Thai and Georgian: names and texts in these scripts (e.g. actor names from TMDb) are now shown instead of boxes
+
+1.7.36
+- Changed: filmography from the web: after a trailer the actor popup and the filmography open again, with the focus on the film whose trailer was played
+
+1.7.35
+- Fix: numeric input: for IP addresses (e.g. name server) only the block being edited was shown; the whole address is now visible, the other blocks dimmed
+
+1.7.34
+- Changed: filmography from the web: for titles in your own library the plot now always comes from the library as well (like the cover); the plot from the web is only shown if the library has none
+
+1.7.33
+- Changed: filmography from the web: titles in your own library show their local cover instead of the poster from the web; if there is no plot from the web, the plot from the library is shown
+
+1.7.32
+- New: actor popup: button "Filmography from the web" opens a page with other films and series of the actor (poster, year, film/series, role, rating, plot); with a TMDb key the data comes from TMDb, without a key from Wikidata and Wikipedia; titles in your own library are marked with a tick and can be opened directly with "Open in library" (film: info page, series: seasons), plus a trailer button
+- Changed: option "Info view: actor info from the web" (before "from Wikipedia") also switches the filmography button; description adjusted, texts in all 22 languages
+- Changed: the TMDb key can now always be entered (also with the trailer source YouTube search) because the filmography uses it too; description adjusted
+- Fix: actor popup: the short biography always scrolled automatically, even with automatic scrolling switched off in the options
+- Changed: changelog: version 1.7.01 is marked as "Release 1.7.01"
+
+1.7.31
+- Changed: default of the option "Show marks on the image as well" is now off (first installation and reset): watched and half-circle marks are shown only at the end of the row by default, the symbols on the images can be switched on in the configuration; FAQ text adjusted
+- Changed: new screenshots in the add-on description (home screen with the new menu bar, info and Lumen view)
+
+1.7.30
+- New: home screen main menu: the menu bar only uses the space up to about the right side (x=1830) and shows whole buttons only; if not all entries fit, the others are hidden and can be shown with the cursor keys or the remote (left/right at the edge of the bar); the buttons are centered
+- New: option "Menu bar: search icon stays in front when the bar scrolls" (menu order): the search icon always stays in front of the buttons while scrolling; off = the icon scrolls like a normal button; text in all 22 languages, reset includes the option
+- Changed: dependency inputstream.adaptive (minimum version 21.0.0) added; it is installed automatically with the skin
+- Changed: marks (watched, started) in lists, banner views, info view and file lists now always appear at the end of the row (after rating, episodes, date or size), at the same place in all views; file lists show them after the date, also in the banner view
+- Changed: new symbol for started titles (filled half circle without a dark rim); watched and half-circle symbols have the same size (24 px) and are centered on the text line; in the info view the symbols on the thumbnail are smaller
+- New: Lumen view also shows the marks for files and on the large poster of the card; banner view shows them on the image
+- Changed: option "Show marks next to the rating" replaced by "Show marks on the image as well" (default: on; only affects list, info and banner views; off = marks only at the end of the row); help text shortened, text in all 22 languages, reset includes the option
+
+1.7.29
+- Changed: classic info page: if "Resume" is available it is now the first button before "Play" and highlighted when the page opens (without a resume point "Play" stays first)
+
+1.7.28
+- Changed: info view for series, seasons and episodes: the frame (card) around the detail area on the right is removed, the description text ends at the bottom of the cover
+- Fixed: home screen Continue watching (series): a click on an episode now opens the series info page with exactly that episode (Play or Resume) instead of always the episode played last in the series
+
+1.7.27
+- New: view "Stream Classic" for series, seasons and episodes: row of titles in the Stream look as for movies; a click on a series opens the row of seasons directly, a click on a season shows the episodes as wide thumbnails (without the series info page in between)
+- New: "Stream Classic" can be chosen with the view button of the lists and in the options under Views & lists > Default view for series, seasons and episodes (each level on its own); it shares the image and letter settings with the Stream view
+- New: text "Stream Classic" in all 22 languages
+- Changed: default of the option Info view: Rating design is now design 5 (number with five stars); applies to new installations and reset
+- New: two new screenshots (Stream Classic) in the add-on description; screenshots of the info pages and the actor popup show rating design 5
+
+1.7.26
+- Changed: info page (Stream): if "Resume" is available it is now the first button and "Play" the second; "Resume" is highlighted when the page opens (without a resume point "Play" stays on top and highlighted)
+- Fixed: info page in the player: the actors could not be reached with the remote or the cursor keys when the plot text was short (the scroll bar did not take focus)
+- Changed: info page in the player: no actor is highlighted when the page opens; the highlight appears with the first cursor key (Down, Left or Right highlights the first actor)
+
+1.7.25
+- New: option "Info view: rating design" (Lumen configuration > Information & marks > tab "Views"): the rating below the poster now comes in five views - 1 ring with the number, 2 chip with a star ("8.4 / 10"), 3 number with a bar, 4 ten segments (default), 5 number with five white stars; a click switches to the next view. The value is part of the defaults and is set to view 4 on reset. The texts are available in all 22 languages
+- New: info page in the player: the actors can be selected (Down from the plot text, then Left/Right); a click opens the actor popup with a short biography and "More titles with ..." as on the Stream info page; "More titles" closes the player info and shows the library filtered by the actor (for episodes in the series)
+- Fixed: info page (Stream and classic): while the actor popup was open, the audio and subtitle language chips only showed the first language (e.g. "Deutsch" instead of "Deutsch, Englisch"); the language lists are now kept
+- Fixed: info page: after closing the actor popup the language chips disappeared for a moment; they now stay in place
+- Changed: defaults for a fresh install and for "Reset" matched with the current settings of the reference system (new: rating design = view 4)
+- Changed: the default view for movies and series is now "Stream" (before: Lumen); applies to a fresh install and when the views are reset
+- Changed: Lumen guide (FAQ) updated with the new option and new pictures of the info pages
+
+1.7.24
+- New: the rating below the poster (info pages and series page) is now shown as ten small segments with the number above it instead of five stars; smaller and fitting the skin better
+- Changed: classic info page redesigned in the style of the Stream info page: title or clearlogo, info line, plot, cast with up to six portraits, the buttons in one row centred below the cast (bottom edge level with the cover), cover with rating on the right
+- New: classic info page: the actors can be selected; a click opens the actor popup with a short biography (Wikipedia) and "More titles" as on the Stream info page
+- Changed: classic info page: the buttons "Choose fanart", "Director" and "Versions" and the extra chip rows were removed
+- Changed: the option "Classic info page (instead of Stream info page)" is now called "Classic info page" and is located under Lumen configuration > Information & marks > tab "Views" (before: Views & lists)
+- Changed: the five options "Stream view: ..." (clearlogo movies, clearlogo series, info page for series, rating below the poster, actor info from Wikipedia) are now called "Info view: ..." (in all 22 languages)
+- Changed: info page in the player redesigned: cast below the plot (six portraits with name and role, otherwise as a name list), facts below on the left, the chips are in a single row at the very bottom; if they do not all fit, the last ones are hidden
+- Changed: defaults for a fresh install and for "Reset" updated: "Info view: clearlogo (movies)" is now on by default (clearlogo instead of title text for movies)
+- Changed: new screenshots in the addon folder (info page, series page, details, actor popup with Wikipedia text)
+
+1.7.23
+- Fixed: season lists (Stream view, season page of a series, and the views that list seasons) showed "Season 1" instead of "Staffel 1" for shows whose scraper stored the season name in English; seasons are now always named "Season N" in the language of the skin (e.g. "Staffel N" in German), "All seasons" and specials are unchanged
+
+1.7.22
+- New: option "Zoom image when highlighted" (skin settings, with the marks in views): the highlighted image is slightly enlarged inside the white frame; text and labels stay unchanged. On by default, can be switched off at any time (also covered by the settings reset)
+- Changed: all views (poster, small poster, square, wide cards, music band, music round, Lumen, music shelf, stream, stream music) and home cards: the zoom now affects only the image inside the highlight, no longer the whole card including the text
+- Changed: Stream view, details page of movies and series: the roles below the actors no longer scroll as a marquee, long roles are shown shortened with ... at the end
+
+1.7.21
+- Changed: All views and home cards: a highlighted item is no longer enlarged (no zoom effect), it is only marked by the frame
+- Changed: Stream, row view with info, banner, music band, music round, columns track list and TV guide: the text of a highlighted entry is no longer bold, only white
+- Fixed: labels of highlighted items now sit at the same height as the others (poster, small poster, square, wide cards, music band, stream); on the wide home cards (e.g. New episodes) the second line was clipped below letters such as g
+
+1.7.20
+- Fixed: Stream view, series details page (Kodi 21): opening the actor popup made the page behind it jump back to the info page and become unusable; after closing the popup the details page now stays and the focus returns to the actor
+
+1.7.19
+- Changed: Stream view, series info page: the cast line below the description was removed (the cast is still shown on the Information page)
+- Changed: Add-on information: screenshot of the series info page re-recorded
+
+1.7.18
+- Changed: Add-on information: new screenshots of the info and details pages of movies and series (with rating stars) and of the actor popup
+
+1.7.17
+- Fixed: Stream view, details page of movies and series: long role names below the actors no longer run into the Back button; the role now stays on one line and scrolls when needed
+
+1.7.16
+- Changed: Stream view, details page (Information) of movies and series: title or clearlogo and info line now have the same size and position as on the info page, so nothing jumps when switching; the plot starts a little lower accordingly
+
+1.7.15
+- Changed: Stream view, info and details pages of movies and series: the chips (runtime, resolution, audio, languages, rating) now sit at the very bottom at the same height, giving the plot more room
+- New: Stream view, info page of series: new Back button below "Add to favourites"
+
+1.7.14
+- New: Stream view, details page of series: the cast can be selected and opens the actor popup like for movies (photo, name, role, info from Wikipedia, "More titles with ..." shows all series of the library with this actor)
+- Changed: Details page of series: the heading "Cast" sits a little higher so the actor highlight does not run into it
+
+1.7.13
+- New: Stream view: the rating below the poster is shown as five stars (filled in quarter steps) with the number below, on the info page and details page of movies and on the series info page; still switchable with the option "Stream view: rating below the poster"
+- New: Stream view, details page of movies and series: the cast can be selected; a click opens a popup with a large photo, name and role plus the buttons "More titles with ..." (shows all movies or series of the library with this actor) and "Close"
+- New: Actor popup shows a short biography, description, date and place of birth (with age) or date of death from Wikipedia/Wikidata in the language of the skin (English as fallback); results are cached
+- New: Option "Stream view: actor info from Wikipedia" (Information & Marks > Views) switches the internet lookup on or off; on by default and part of "Reset everything"; texts in all 22 languages
+- Changed: Defaults of the first installation and of "Reset everything" regenerated from the current settings (among others scroll speed Normal for home and interface); views for new and reset lists extended by movies by genre and by year
+- Changed: Details page: the heading "Cast" sits a little higher so the actor highlight does not run into it
+
+1.7.12
+- New: Stream view: the info page and details page of movies show the rating as a chip again (Information & Marks > Info chips > Info page > Rating); the chip was missing there before
+- New: Stream view: the rating is shown as a number below the poster, on the info page and details page of movies and on the series info page
+- New: Option "Stream view: rating below the poster" (Information & Marks > Views) switches only this display on or off; on by default and part of "Reset everything"; texts in all 22 languages
+- Changed: The chips of the series info page (resolution, sound, rating, age rating) now follow the settings under Info chips > Info page instead of those of the views
+
+1.7.11
+- New: Stream view: clicking a series (everywhere you used to go straight to the season overview, also from the home screen) now first shows a series info page with clearlogo or title, info line, plot, cast, chips (resolution and sound of the offered episode, rating, age rating according to the chip settings), poster and a darkened background like the movie info view
+- New: Series info page: button to play the episode played last (resume) or the next episode, e.g. "Season 2: episode 3 - resume"
+- New: Series info page: button "More episodes" leads to the known Stream season overview (straight to the episode list for series with one season)
+- New: Series info page: button "Trailer" (after the trailer you return to the page) and button "Add to favourites" / "Remove from favourites"
+- New: Series info page: button "Information" with a details page (plot, chips, genre, studio, last watched, cast with photos), "Back" returns to the info page
+- New: Option "Stream view: info page for series" (Information & Marks > Views), on by default and part of "Reset everything"; texts in all 22 languages
+- New: Stream view season page: the clearlogo of the series is shown at the top left instead of the title (can be switched off with the existing clearlogo option of the Stream view, then the title is shown); the season list gets more room
+- New: Chips for series in the views (Info, Wall, Small posters, Poster Wall, Lumen, Banner, Stream and others): resolution, sound and languages of the episode the series info page offers (before only rating and age rating)
+- Fixed: Trailer button for series on Kodi 21: a wrong trailer or none was played, because the series request with the field "trailer" failed there and the title of an arbitrary list item was searched instead
+- Fixed: Series with only one season: the series info page stayed black on Kodi 21 (the path of the series was not recognised); the page now also retries when the library delivers no data right after the start
+- Changed: Starting the trailer no longer switches to full screen twice (could open the player menu)
+- Changed: The defaults for installation and "Reset everything" were updated with the current settings of the test system (home screen marquee speed: medium)
+
+1.7.10
+- Fixed: Trailer from the home screen: when a trailer started from the info page (More) ends or is stopped, the info page opens again reliably (before, you sometimes stayed on the home screen because the Info key was sent too early and got lost; now it waits briefly, checks and retries if needed)
+- New: Stream view: Right from a season jumps to the episode played last in that season if it is only partly watched; if the season is completely watched or nothing was played, the focus is on episode 1 (also applies to a click on a season)
+
+1.7.09
+- New: Settings (main window): when moving between the two blocks of tiles the column is kept; Down and Up land directly below or above the current tile instead of in the first column
+
+1.7.08
+- New: All lists that are scrolled from top to bottom (library views List, Poster, Wall etc., music views, Columns, Stream lists, Games views, Favourites, Playlist, Search, File manager, Event log): the list now stops at the last entry instead of starting again at the top right away; only another press of Down after a short pause jumps to the first entry (with a held key the list never jumps to the top by accident)
+- Note: lists that are only scrolled left and right (row views, the cover row of the Stream view) still wrap around as before
+- New: LibreELEC settings: in the tabs, Down on the last entry now leads to the Save and Cancel buttons (before only via Right); Up from the buttons leads back into the list of the current tab
+
+1.7.07
+- Fixed: LibreELEC settings (add-on service.libreelec.settings): the text in the Save and Cancel buttons sat at the top edge instead of the centre; Lumen now ships its own version of the window (main window and setup wizard) with vertically centred button text (the window's images are in the media folder with the prefix lele_)
+
+1.7.06
+- New: Home screen: new option "Running text speed" (Normal / Medium / Slow) under Home > Appearance, right below "Running text in the widgets"; a slower speed looks smoother on weak devices such as a Raspberry Pi (only applies when running text is on; affects the running subtitle line and the line-by-line scrolling of the titles under the posters)
+- New: Views & Lists > Texts: new option "Running text speed in views" (Normal / Medium / Slow) for titles and other long texts in the library views (Poster, Wall, Banner, Music, Stream, Columns, etc.); home screen and views can be set separately
+- Changed: "Reset all" sets both speeds back to Normal; the new texts are available in all 22 languages
+
+1.7.05
+- New: Music view Columns: a second click on the track that is playing right now stops playback (a click on another track plays the album from that track on, as before)
+
+1.7.04
+- New: Music view Columns: the track that is playing right now is marked in the track column: a small play icon instead of the track number and bold text in the accent colour (black on white when it is the highlighted entry)
+
+1.7.03
+- Changed: Music view Columns: the counters now sit in the column headings (Artists (3/1580), Albums (1/6), Tracks (1/7)); the counter line at the top left is gone in this view
+- Fixed: Columns: when switching to another album or artist the album and track columns kept the position of the previous entry marked (e.g. track 3); the mark is now on the first entry again
+- New: Columns: if a track of the shown album is playing, it is marked in the track column
+- Changed: Add-on information: the focus frame of the screenshots is narrower
+- Changed: The add-on information screenshots show the Columns view with the new counters
+
+1.7.02
+- Changed: Music view Lumen Musik: the info chips (rating, year, genre, duration, play count, added, album type) now sit at the bottom at the same position as in the other views; the card is slightly shorter with a larger cover, the cover band moves up
+- Changed: Music view Shelf: the info chips sit at the bottom left at the position of the other views instead of centred below the title
+- Changed: The add-on information screenshots show the Lumen Musik view with the new chips
+
+1.7.01 - Release 1.7.01
+- New: Music view Columns (artist list): artists, albums and tracks side by side on one page; the albums follow the marked artist and the tracks follow the marked album (the lists load after a short pause so quick scrolling is not disturbed). A click on a track plays the album from that track on, so the player can skip to the next track
+- New: Columns: counter at the top, info chips at the bottom (of the track or the album) at the position of the other views, an own scrollbar per column, sort buttons and the letter button greyed out
+- New: Columns can be chosen under Views & lists > Default view > Artists in the options (press OK after Stream)
+- Changed: Lumen view: the info chips now sit at the bottom at the same position as in the other views; the card is a little shorter and the plot has more room
+- Changed: Poster Wall view: the info chips are in one row across the full width (with many languages they wrapped into a second row)
+- Changed: Default values for installation and reset updated from the reference system (among others default view Artists: Columns, menu Music: Artists, views for new lists)
+- Changed: The screenshots in the add-on information show the Lumen view anew and the new Columns view
+
+1.6.22
+- Changed: Info view (movies and TV shows): the info chips now sit at the bottom, at the same position as in the other views; the list ends at the same height, so the gap between media and chips is the same everywhere
+- Changed: Info view (movies): title and year/genre moved up; in the space of the chips there are now director, writer, country and studio
+- Changed: Info view (TV shows): the space of the chips is used for the plot (next to the poster for shows, directly below the title line for episodes, with much more room)
+- Changed: Info view (music): the chips sit at the bottom like in the other views; year, genre, track etc. moved up, and the list ends at the same height
+- Changed: Stream view (movies, TV shows and music): the info chips sit at the bottom, at the same position as in the other views; the row of tiles is a little higher for that
+- Changed: The screenshots of the Info view and the Stream view (movies and music) in the add-on information were taken again
+
+1.6.21
+- Change: the screenshot of the Stream view (movies) in the add-on information was retaken; the focus frame is now as thin as in the view itself
+
+1.6.20
+- Fix: add-on overview: the button Updates available now counts only the real add-on updates (no longer the entries Install all updates and Install only automatic updates) and is hidden as soon as no updates are pending; the number updates by itself while the overview is open
+
+1.6.19
+- Fix: Stream view, season page and episode page (show with one season): the info chips of the marked episode now sit at exactly the same position as in the other views (poster, list etc.), and the episode list ends at the same height as there, so the gap between the media and the chips is the same everywhere
+
+1.6.18
+- Fix: Stream view, season page and episode page (show with one season): the info chips of the highlighted episode now have the same distance to the episode list as the chips in the Poster view
+
+1.6.17
+- Changed: Trailer search (YouTube) optimised: results with good picture quality (1080p/4K) and an audio track in the search or fallback language are preferred; portrait and low-quality videos are ranked lower
+- Note: For trailer playback the YouTube add-on version 8 (beta) is recommended. With version 7.4.4 and InputStream Adaptive, stuttering, freezing after a few seconds and audio dropouts or loops can occur. The usual causes are changes on YouTube's side (segments are blocked with HTTP 403 when the add-on uses a player client that is no longer accepted), problems between MPEG-DASH and InputStream Adaptive (e.g. VP9/AV1 codec switches) and automatic refresh-rate switching with 60 fps videos
+
+1.6.16
+- Changed: Stream info page (overview): the info chips are now the same as on the details page, additionally with audio and subtitle language; they can be chosen with the options Info chips > Info page
+
+1.6.15
+- Fix: home screen: when you come back to the home screen from a TV show or episode page (e.g. from Continue watching - TV shows) with Back, the focus is on the item again and no longer on the search icon
+
+1.6.14
+- New: Stream view, season page and episode page (show with one season): the info chips of the highlighted episode are shown at the bottom of the screen, the same as in the Lumen view (duration, codec, resolution, audio, audio and subtitle languages, rating etc.); they only appear while an episode is highlighted and can be switched on and off with the options Info chips > Views
+- Fix: Stream view, shows with only one season: the info line of the show (year, genre) is shown below the clear logo, like for shows with several seasons, no longer the line of the highlighted episode
+- Fix: info chips: the duration is no longer hidden for episodes shown on a season or show page
+
+1.6.13
+- Fix: add-on overview: the button Updates available disappears after updating (the number comes from the list of pending updates instead of the stale counter)
+- New: option Classic info page (instead of the Stream info page) with the OK key options: off shows the info page in Stream style, on the classic Lumen info page
+- Changed: OK key (home screen movies, home screen TV shows, library): the choice Stream is gone, the info page is shown in Stream style; existing Stream settings are changed to Info page; texts of the options adapted in all languages
+- Fix: home screen, TV shows: the option TV shows from the home screen: open overview works again (the click opens the Stream season and episode overview instead of the info page)
+- Changed: trailer search (YouTube): the best results are checked on the YouTube page; videos with 1080p/4K and with an audio track in the search or second language are preferred, vertical videos are rated down
+- Changed: default values for installation and reset updated from the reference system (e.g. TV shows from the home screen: open overview; default view for the add-on lists Updates and Video add-ons)
+
+1.6.12
+- Changed: trailers: after a trailer started from an info page has played (or was stopped), the info page of the item opens again
+
+1.6.11
+- Changed: season overview of all views (e.g. Poster, Info, List): the greyed-out sort button now also reads Sort by: Season (instead of the sort of the folder, e.g. Title)
+
+1.6.10
+- Changed: trailer search: trailers with good picture quality are preferred (4K/UHD/HDR and HD in the title or YouTube label, results of the YouTube HD filter; poor quality such as 480p is rated down)
+
+1.6.09
+- Fix: Stream view, season page: the episode list on the right is now always sorted by season and episode (with sorting by title it started with season 2, and * All seasons jumped to S2E1; scrolling up to season 1 was not possible)
+- Changed: Stream view, season page: the sort button is greyed out and reads Sort by: Season (instead of the sort of the folder, e.g. Title)
+- Fix: Stream view, shows with only one season: no back tile above the episodes any more; the Up key on the first episode leads straight to the header
+- Changed: Stream view, shows with only one season: the sort button is greyed out like for shows with several seasons and reads Sort by: Season
+
+1.6.08
+- Fix: Add-on settings: rows with a check mark or slider (e.g. YouTube, Advanced) are no longer covered by the check mark; text that is too long is cut off before the element and scrolls as a marquee when highlighted
+- Fix: Add-on settings: the description at the bottom is no longer cut off (two lines, scrolls automatically when longer)
+- Fix: Number input (e.g. bandwidth in add-on settings): the number pad showed texts like Pictures, Music, Videos instead of the digits; it shows the digits 0 to 9 again
+
+1.6.07
+- Changed: Home screen, Now playing: the button "To player" has the same grey colour as "Pause" when it is not highlighted
+
+1.6.06
+- Fix: Stream view (music, song list): ".." and the header buttons (view, sort) can be reached with the arrow keys again; the list no longer jumps back to the first track
+- Fix: Stream view (video and music): ".." can be selected again, the first entry is only skipped when a folder is opened
+
+1.6.05
+- Changed: default values for installation and reset updated from the reference system (default view for other music lists: Stream)
+- Changed: Stream info page (details): chips are now below the plot, with the same gap as in the other views
+- Changed: Info of the video players: chips are now below the plot, with the same gap as in the other views
+
+1.6.04
+- Changed: Stream view, season page: positions are calculated instead of searched (faster for shows with many episodes)
+- Changed: Stream view: scroll bar removed
+- Changed: Stream view: highlight frame of the tiles thinner (like the home screen), label of the highlighted tile with more room
+- Changed: Stream info page: smaller gap between plot and chips
+
+1.6.03
+- Fix: Stream view, season page: fanart, logo and info line were missing on newly opened shows (mainly on slow devices such as Android TV)
+
+1.6.02
+- Added: Back button on the Stream info page
+- Added: options "Clear logo (movies)" and "Clear logo (series)" for the Stream view (Information & marks > Views); the tile row always shows the title as text
+- Added: Stream view: shows with only one season always show "All seasons" and the season on the left, whatever the Kodi setting says
+- Added: Stream view: long plots in the episode rows scroll automatically (option "Auto-scroll long plots")
+- Added: the option "Auto-scroll long plots" also applies to add-on info, PVR radio text and games
+- Added: Stream view, season page: the highlighted season shows its episodes on the right, a click on a season marks the episode watched last and does not open another view; ".." (back) and "* All seasons" are on the left again
+- Changed: Stream view: running time removed from the episode rows, more room for the description, season list shows "Episodes" in the skin language
+- Changed: default values for installation and reset and the default views (also individual lists) updated from the reference system; "Apply to all lists" also switches individually chosen views
+- Fix: Stream info, details page: studio is no longer cut off
+
+1.6.01 - Release 1.6
+- Added: Stream view for movies, TV shows, seasons, episodes and music; selectable under View and as default view
+
+1.5.03
+- Fix: Texts from ID 32000 on are shown again
+
+1.5.02
+- Fix: GUI errors in Kodi 22 (Piers) fixed
+
+1.5.01 - Release 1.5
+- Added compatibility with Kodi 22 (Piers)
+
+1.4.01 - Release 1.4
+- Fix: Up Next: the countdown bar now runs back smoothly and reliably in every design (it is a skin animation that starts as soon as the pop-up is visible); the time counts down evenly
+- Fix: Up Next: if the pop-up does not open, it is opened once more; the countdown only starts once it is visible
+- Fix: Seeking: the target position is marked on the timeline in all players (video and music), also right after the start of a video, as a flat, subtle mark
+- Fix: The option Show mark when seeking now works for all players; music has its own option
+- Fix: Wake up NAS disks: the wake-up only starts when the start page is completely loaded (the cover images are no longer disturbed)
+- Fix: Series on the start page: series with only one season also jump to the last played episode
+- Fix: Opening a series from the start page again jumps to the last played season reliably
+- Fix: Back from a series to the start page: the series is marked again instead of the search
+- Fix: Library header: more of the title is readable in lists with the 'All movies' button
+- Fix: Poster Wall: the chips start at the left edge below the big poster
+- Fix: Add-on info: the frame around the screenshots is no longer cut off
+
+1.3.01 - Release 1.3
+- Trailer function: own trailer search with YouTube or TMDb
+- Minor bug fixes
+
+1.2.01 - Release 1.2
+Views and start page
+- Library views: Lumen, Poster, Wall, Banner, Poster Wall, List and Info view
+- Music views: Lumen Music, Round, Shelf
+- Start page with detail area, widget rows and Up Next
+- Colours White (default), Grey and Orange
+
+Players
+- Lumen Player 1-5 for video, live TV and music, selectable separately
+- Up Next with several designs, clearlogo in all players
+- Info chips with symbols and language chips, selectable per area
+
+Lumen configuration
+- Groups with tabs, a description for every option
+- Backup and restore, Reset all
+- Pictures per view, own menu entries, sortable main menu
+
+Other
+- 22 languages
+- Optional donate card (can be hidden)
+- Requires Kodi 21 (Omega); Global Search, Artist Slideshow and YouTube are installed automatically
+
+1.1.01 - First stable release
+
+Earlier versions
+1.0.x - Development versions
+
+
