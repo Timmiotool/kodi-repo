@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="skin.lumen/icon.png" width="110" alt="Lumen">
+  <img src="repository.timmiotool/icon.png" width="200" alt="Timmiotool Repository">
 </p>
 
 <h1 align="center">Timmiotool Kodi-Repository</h1>
