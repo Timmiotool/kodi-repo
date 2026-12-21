@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://timmiotool.github.io/kodi-repo/repository.timmiotool/repository.timmiotool-1.0.2.zip"><img src="https://img.shields.io/badge/Repository-ZIP%20herunterladen-30363d?style=flat-square" alt="Repository-ZIP herunterladen"></a>
+  <a href="https://timmiotool.github.io/"><img src="https://img.shields.io/badge/Lumen-Homepage-30363d?style=flat-square" alt="Lumen-Homepage"></a>
   <img src="https://img.shields.io/badge/F%C3%BCr-Kodi-30363d?style=flat-square" alt="Für Kodi">
   <img src="https://img.shields.io/badge/Sprachen-22-30363d?style=flat-square" alt="22 Sprachen">
 </p>
@@ -19,7 +20,7 @@
 
 ## Lumen – Cover und Fanart im Mittelpunkt
 
-Dunkles Design, das deine Bibliothek in den Vordergrund stellt: große Cover, Fanart, klare Informationen. Lumen ist ressourcenschonend und läuft auch auf leistungsschwacher Hardware flüssig.
+Dunkles Design, das deine Bibliothek in den Vordergrund stellt: große Cover, Fanart, klare Informationen. Lumen ist ressourcenschonend und läuft auch auf leistungsschwacher Hardware flüssig. Alles Weitere auf der **[Lumen-Homepage](https://timmiotool.github.io/)**.
 
 <p align="center">
   <img src="skin.lumen/resources/screenshots/screenshot-01.jpg" width="49%" alt="Startseite">
@@ -46,30 +47,24 @@ Dunkles Design, das deine Bibliothek in den Vordergrund stellt: große Cover, Fa
 
 ## Installation
 
-**1. Unbekannte Quellen erlauben**
-`Einstellungen › System › Add-ons › Unbekannte Quellen` einschalten.
+In zwei Minuten startklar.
 
-**2. Quelle hinzufügen**
-`Einstellungen › Dateimanager › Quelle hinzufügen` und diese Adresse eintragen:
+### Variante A – mit dem Repository (inkl. Updates)
 
-```
-https://timmiotool.github.io/kodi-repo/
-```
+1. Lade die [Repository-ZIP](https://timmiotool.github.io/kodi-repo/repository.timmiotool/repository.timmiotool-1.0.2.zip) herunter.
+2. In Kodi: `Einstellungen › Add-ons › Aus ZIP-Datei installieren` und die Datei wählen (unbekannte Quellen ggf. erlauben).
+3. Dann `Aus Repository installieren › Timmiotool Repository › Oberfläche › Skin › Lumen`.
+4. Aktivieren unter `Einstellungen › Oberfläche › Skin`.
 
-Als Namen zum Beispiel `timmiotool` vergeben.
+### Variante B – nur die ZIP-Datei
 
-**3. Repository installieren**
-`Einstellungen › Add-ons › Aus ZIP-Datei installieren › timmiotool › repository.timmiotool › repository.timmiotool-1.0.2.zip`
+1. Lade die [Lumen-ZIP-Datei](https://timmiotool.github.io/#install) herunter.
+2. Unter `Einstellungen › Add-ons › Aus ZIP-Datei installieren` die Datei wählen.
+3. Unter `Einstellungen › Oberfläche › Skin` „Lumen“ aktivieren.
 
-**4. Lumen installieren**
-`Aus Repository installieren › Timmiotool Repository › Oberfläche › Skin › Lumen`
+Ohne Repository aktualisierst du von Hand.
 
-> Ohne Dateimanager: Die [Repository-ZIP](https://timmiotool.github.io/kodi-repo/repository.timmiotool/repository.timmiotool-1.0.2.zip) herunterladen, auf das Gerät kopieren und in Schritt 3 direkt auswählen.
-
-**5. Aktivieren**
-`Einstellungen › Oberfläche › Skin › Lumen`
-
-Updates kommen danach automatisch über das Repository.
+> Mehr zu Lumen – Ansichten, Player, Highlights und FAQ – auf der **[Lumen-Homepage](https://timmiotool.github.io/)**.
 
 ---
 
@@ -109,13 +104,24 @@ A dark design that puts your library centre stage: large posters, fanart and cle
 
 ### Installation
 
-1. `Settings › System › Add-ons` – enable **Unknown sources**.
-2. `Settings › File manager › Add source` – enter `https://timmiotool.github.io/kodi-repo/` and name it e.g. `timmiotool`.
-3. `Settings › Add-ons › Install from zip file › timmiotool › repository.timmiotool › repository.timmiotool-1.0.2.zip`
-4. `Install from repository › Timmiotool Repository › Look and feel › Skin › Lumen`
-5. Activate under `Settings › Interface › Skin › Lumen`.
+Ready in two minutes.
 
-Alternatively, [download the repository ZIP](https://timmiotool.github.io/kodi-repo/repository.timmiotool/repository.timmiotool-1.0.2.zip) and pick it in step 3. Updates then arrive automatically. Changelog: [skin.lumen/changelog.txt](skin.lumen/changelog.txt)
+**Option A – with the repository (updates included)**
+
+1. Download the [repository ZIP](https://timmiotool.github.io/kodi-repo/repository.timmiotool/repository.timmiotool-1.0.2.zip).
+2. In Kodi: `Settings › Add-ons › Install from zip file` and select the file (allow unknown sources if asked).
+3. Then `Install from repository › Timmiotool Repository › Look and feel › Skin › Lumen`.
+4. Activate under `Settings › Interface › Skin`.
+
+**Option B – ZIP only**
+
+1. Download the [Lumen ZIP file](https://timmiotool.github.io/#install).
+2. `Settings › Add-ons › Install from zip file` and pick the file.
+3. Activate under `Settings › Interface › Skin › “Lumen”`.
+
+Without the repository you update manually. Changelog: [skin.lumen/changelog.txt](skin.lumen/changelog.txt)
+
+More about Lumen – views, players, highlights and FAQ – on the **[Lumen homepage](https://timmiotool.github.io/)**.
 
 ---
 
