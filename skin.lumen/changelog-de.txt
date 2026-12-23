@@ -1,3 +1,6 @@
+1.7.41
+- Neu: Option "Stream-Ansicht: Staffel oeffnet bei zuletzt gesehener Folge" (Informationen & Markierungen > Ansichten), standardmaessig an: Rechts oder OK auf eine Staffel springt zur zuletzt gesehenen Folge dieser Staffel; ausgeschaltet immer zu Folge 1 der Staffel (bei "Alle Staffeln" zur ersten Folge der Serie)
+
 1.7.40
 - Aenderung: Stream-Infoseite (Filme und Serien): Die Buttons sind je nach Sprache unterschiedlich breit (600 bis 760 Pixel, Deutsch 640, Englisch 680), passend zum laengsten Text der jeweiligen Sprache; der Fortschrittsbalken bleibt rechtsbuendig im Button
 - Aenderung: Filmografie aus dem Internet: Der Stern vor der Bewertung ist weiss statt gelb

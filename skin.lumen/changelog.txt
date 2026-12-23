@@ -1,3 +1,6 @@
+1.7.41
+- New: Option "Stream view: season opens at last watched episode" (Information & marks > Views), on by default: Right or OK on a season jumps to the episode of that season watched last; when switched off always to episode 1 of the season (on "All seasons" to the first episode of the show)
+
 1.7.40
 - Change: Stream info page (films and series): the button width now depends on the language (600 to 760 pixels, German 640, English 680), matching the longest label of each language; the progress bar stays right-aligned in the button
 - Change: Filmography from the web: the star in front of the rating is white instead of yellow
