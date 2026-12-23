@@ -1,3 +1,11 @@
+1.8.01 - Release 1.8.01
+- Neu: 13 neue Sprachen: Russisch, Serbisch, Slowenisch, Litauisch, Lettisch, Estnisch, Katalanisch, Baskisch, Galicisch, Islaendisch, Albanisch, Mazedonisch und Belarussisch - Lumen gibt es jetzt in 35 Sprachen
+- Aenderung: Sprachdateien ueberarbeitet und erweitert
+- Aenderung: Startseite: Die Buttons "Abspielen" und "Mehr" im Detailbereich sind jetzt uebersetzt; ihre Breite passt sich dem Text der jeweiligen Sprache an
+- Aenderung: Stream-Infoseite: Die neuen Sprachen haben jeweils die passende Button-Breite
+- Aenderung: Schauspieler-Popup: Die Kurzbiografie wird auch in den neuen Sprachen auf Wikipedia gesucht
+- Aenderung: Add-on-Beschreibung in den neuen Sprachen
+
 1.7.41
 - Neu: Option "Stream-Ansicht: Staffel oeffnet bei zuletzt gesehener Folge" (Informationen & Markierungen > Ansichten), standardmaessig an: Rechts oder OK auf eine Staffel springt zur zuletzt gesehenen Folge dieser Staffel; ausgeschaltet immer zu Folge 1 der Staffel (bei "Alle Staffeln" zur ersten Folge der Serie)
 

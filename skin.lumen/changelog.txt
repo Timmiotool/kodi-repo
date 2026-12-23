@@ -1,3 +1,11 @@
+1.8.01 - Release 1.8.01
+- New: 13 new languages: Russian, Serbian, Slovenian, Lithuanian, Latvian, Estonian, Catalan, Basque, Galician, Icelandic, Albanian, Macedonian and Belarusian - Lumen is now available in 35 languages
+- Change: language files revised and extended
+- Change: home screen: the buttons "Play" and "More" in the detail area are now translated; their width follows the text of each language
+- Change: Stream info page: the new languages each get the matching button width
+- Change: actor popup: the short biography is also searched on Wikipedia in the new languages
+- Change: add-on description in the new languages
+
 1.7.41
 - New: Option "Stream view: season opens at last watched episode" (Information & marks > Views), on by default: Right or OK on a season jumps to the episode of that season watched last; when switched off always to episode 1 of the season (on "All seasons" to the first episode of the show)
 
