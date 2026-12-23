@@ -34,7 +34,7 @@ Dunkles Design, das deine Bibliothek in den Vordergrund stellt: große Cover, Fa
 | **Nächste Folge** | Am Ende einer Folge bietet ein Countdown die nächste an – in sechs Designs |
 | **Info-Chips** | Codec, Auflösung, Ton, Sprachen, Bewertung und mehr als aufgeräumte Chips mit Symbolen |
 | **Lumen Konfiguration** | Alle Optionen in Gruppen, jede mit kurzer Beschreibung direkt darunter |
-| **22 Sprachen** | Der Skin spricht deine Sprache |
+| **35 Sprachen** | Der Skin spricht deine Sprache |
 
 ---
 
@@ -98,7 +98,7 @@ A dark design that puts your library centre stage: large posters, fanart and cle
 - **Up next** countdown at the end of an episode – in six designs
 - **Info chips** for codec, resolution, audio, languages and rating
 - **Lumen settings** grouped, each with a short description
-- **22 languages**
+- **35 languages**
 
 ### Installation
 
