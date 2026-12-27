@@ -1,3 +1,10 @@
+1.8.02 - Release 1.8.02
+- Behoben: Player: Vergroesserung, vertikale Verschiebung, Pixelseitenverhaeltnis und andere Werte mit Schieberegler liessen sich nicht einstellen - der Regler wurde riesig gezeichnet und reagierte nicht auf links/rechts
+- Aenderung: Player: Waehrend ein Wert per Schieberegler eingestellt wird, sind Einstellungsfenster und Player-Leiste ausgeblendet, damit die Wirkung im Bild zu sehen ist
+- Behoben: Suchleiste der Player: Der Regler ist jetzt als waagerechter Regler angelegt
+- Behoben: Stream-Ansicht: Bei Serien mit nur einer Staffel startet OK auf einer Folge das Video sofort (angefangene Folgen werden fortgesetzt), wie bei Serien mit mehreren Staffeln; die Infoansicht oeffnet sich nicht mehr
+- Behoben: Kodi 22: Die Option fuer die OK-Taste in der Bibliothek hatte bei "Abspielen" keine Wirkung
+
 1.8.01 - Release 1.8.01
 - Neu: 13 neue Sprachen: Russisch, Serbisch, Slowenisch, Litauisch, Lettisch, Estnisch, Katalanisch, Baskisch, Galicisch, Islaendisch, Albanisch, Mazedonisch und Belarussisch - Lumen gibt es jetzt in 35 Sprachen
 - Aenderung: Sprachdateien ueberarbeitet und erweitert

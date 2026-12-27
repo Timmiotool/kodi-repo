@@ -1,3 +1,10 @@
+1.8.02 - Release 1.8.02
+- Fixed: Player: zoom, vertical shift, pixel ratio and other values with a slider could not be adjusted - the slider knob was drawn huge and did not react to left/right
+- Change: Player: while a value is adjusted with a slider, the settings window and the player controls are hidden, so the effect on the picture is visible
+- Fixed: seek bar of the players: the slider is now set up as a horizontal slider
+- Fixed: Stream view: for series with only one season, OK on an episode starts the video at once (started episodes are resumed), as for series with several seasons; the info view no longer opens
+- Fixed: Kodi 22: the option for the OK key in the library had no effect when set to "Play"
+
 1.8.01 - Release 1.8.01
 - New: 13 new languages: Russian, Serbian, Slovenian, Lithuanian, Latvian, Estonian, Catalan, Basque, Galician, Icelandic, Albanian, Macedonian and Belarusian - Lumen is now available in 35 languages
 - Change: language files revised and extended
