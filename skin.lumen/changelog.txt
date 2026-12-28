@@ -1,3 +1,16 @@
+1.8.05
+- New: option "Performance optimization for low-powered devices" (Views & lists > Images): turns off fades, zoom animations and the large background images (default: off)
+- New: option "Titles per row" (Home > Appearance): each row of the home screen loads 10, 15 or 25 titles (default: 25)
+- Change: the background service slows down after 3 seconds without input and then queries Kodi only half as often; a key press wakes it at once
+- Change: tiles and lists of the views slimmed down: identical conditions are only checked once, the look stays the same
+- Change: the logo ring of the info page is only queried while the settings are open
+
+1.8.04
+- Change: background service relieved: Lumen queries Kodi far less often (home screen about 200 instead of 920 queries per second), which mainly helps slower devices
+- Change: home screen: the menu bar is only calculated again when something changes, no longer five times per second
+- Change: Player: the seek mark on the bar is now set by Kodi itself (as in Estuary), without constant polling in the background
+- Change: while another skin is active the background service of Lumen no longer runs; it starts again as soon as Lumen is selected
+
 1.8.03
 - Change: changelog cleaned up
 

@@ -1,3 +1,16 @@
+1.8.05
+- Neu: Option "Leistungsoptimierung fuer schwache Geraete" (Ansichten & Listen > Bilder): schaltet Ueberblendungen, Zoom-Animationen und die grossen Hintergrundbilder ab (Standard: aus)
+- Neu: Option "Titel pro Reihe" (Startseite > Darstellung): jede Reihe der Startseite laedt 10, 15 oder 25 Titel (Standard: 25)
+- Aenderung: Hintergrunddienst arbeitet nach 3 Sekunden ohne Eingabe langsamer und fragt Kodi dann nur noch halb so oft ab; ein Tastendruck weckt ihn sofort
+- Aenderung: Kacheln und Listen der Ansichten verschlankt: gleiche Bedingungen werden nur noch einmal geprueft, das Aussehen bleibt gleich
+- Aenderung: Der Logo-Ring der Info-Seite wird nur noch abgefragt, wenn die Einstellungen offen sind
+
+1.8.04
+- Aenderung: Hintergrunddienst entlastet: Lumen fragt Kodi deutlich seltener ab (Startseite rund 200 statt 920 Abfragen pro Sekunde), das entlastet vor allem schwaechere Geraete
+- Aenderung: Startseite: Die Menueleiste wird nur noch neu berechnet, wenn sich etwas aendert, nicht mehr fuenfmal pro Sekunde
+- Aenderung: Player: Die Suchmarke auf der Leiste wird jetzt von Kodi selbst gesetzt (wie in Estuary), ohne staendige Abfrage im Hintergrund
+- Aenderung: Ist ein anderer Skin aktiv, laeuft der Hintergrunddienst von Lumen nicht mehr; er startet wieder, sobald Lumen gewaehlt wird
+
 1.8.03
 - Aenderung: Changelog bereinigt
 
