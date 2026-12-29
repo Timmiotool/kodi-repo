@@ -1,3 +1,14 @@
+1.8.06
+- Neu: Bibliothek und Listen: Am ersten Eintrag geht es mit "Hoch" (waagerechte Reihen: "Links") ans Ende der Liste, am letzten Eintrag zurueck zum Anfang. Der erste Druck haelt an und zeigt den Hinweis "Nochmal druecken: zum Ende" bzw. "zum Anfang", der zweite springt; eine gehaltene Taste springt nicht. Die Buttons oben sind in waagerechten Reihen mit "Hoch" erreichbar, sonst mit "Links"
+- Neu: Lumen Konfiguration: eigener Menuepunkt "Leistung" mit Leistungsoptimierung und Titel pro Reihe
+- Neu: Leistungsprofile "Maximales Tempo", "Ausgewogen" und "Volle Optik" stellen alle Leistungsoptionen auf einmal ein
+- Neu: Leistungsoptimierung einzeln einstellbar: Ueberblendungen, Zoom, weiches Scrollen, Lauftext, Hintergrundbild der Startseite, Hintergrundbilder in Ansichten und Infoseiten
+- Neu: Nach einer Neuinstallation fragt Lumen einmalig, welches Leistungsprofil zum Geraet passt
+- Neu: Lumen Konfiguration: Suche nach Einstellungen mit Sprung zur Option und Liste der geaenderten Einstellungen
+- Aenderung: Lange Titel haben in der Stream-Ansicht und auf der Startseite mehr Platz und werden seltener abgeschnitten
+- Aenderung: Global Search: "Hoch" am ersten Treffer fuehrt ans Listenende, die Buttons oben sind mit "Links" erreichbar
+- Aenderung: Standard fuer Neuinstallation und Zuruecksetzen aktualisiert: Genres, Jahre, Quellen, Add-on-Uebersicht und Musik-Startseite nutzen die eingestellte Standardansicht
+
 1.8.05
 - Neu: Option "Leistungsoptimierung fuer schwache Geraete" (Ansichten & Listen > Bilder): schaltet Ueberblendungen, Zoom-Animationen und die grossen Hintergrundbilder ab (Standard: aus)
 - Neu: Option "Titel pro Reihe" (Startseite > Darstellung): jede Reihe der Startseite laedt 10, 15 oder 25 Titel (Standard: 25)

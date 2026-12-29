@@ -1,3 +1,14 @@
+1.8.06
+- New: library and lists: on the first item "Up" (horizontal rows: "Left") goes to the end of the list, on the last item back to the beginning. The first press stops and shows the hint "Press again to go to the end" or "to the beginning", the second one jumps; a held key does not jump. The buttons at the top are reached with "Up" in horizontal rows, otherwise with "Left"
+- New: Lumen configuration: separate menu item "Performance" with the performance optimization and titles per row
+- New: performance profiles "Maximum speed", "Balanced" and "All effects" set all performance options at once
+- New: performance optimization can be adjusted in detail: fades, zoom, smooth scrolling, scrolling text, background image of the home screen, background images in views and info pages
+- New: after a new installation Lumen asks once which performance profile suits the device
+- New: Lumen configuration: search for settings with a jump to the option, and a list of the changed settings
+- Change: long titles have more room in the Stream view and on the home screen and are cut off less often
+- Change: Global Search: "Up" on the first result goes to the end of the list, the buttons at the top are reached with "Left"
+- Change: defaults for new installations and reset updated: genres, years, sources, add-on overview and music start page use the chosen default view
+
 1.8.05
 - New: option "Performance optimization for low-powered devices" (Views & lists > Images): turns off fades, zoom animations and the large background images (default: off)
 - New: option "Titles per row" (Home > Appearance): each row of the home screen loads 10, 15 or 25 titles (default: 25)
