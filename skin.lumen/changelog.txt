@@ -1,3 +1,10 @@
+1.8.07
+- New: "Choose art" shows thumbnails as tiles instead of a text list with "Remote art"
+- New: selection dialogs show pictures next to the entries if Kodi provides them (e.g. poster, fanart and clearlogo in "Choose art")
+- New: file browser dialog: drives, folders and files have an icon
+- Change: Lumen configuration: the search shows the full path below each result (category > tab)
+- Fix: selection dialogs: the text of long buttons such as "Add art type" was cut off
+
 1.8.06
 - New: library and lists: on the first item "Up" (horizontal rows: "Left") goes to the end of the list, on the last item back to the beginning. The first press stops and shows the hint "Press again to go to the end" or "to the beginning", the second one jumps; a held key does not jump. The buttons at the top are reached with "Up" in horizontal rows, otherwise with "Left"
 - New: Lumen configuration: separate menu item "Performance" with the performance optimization and titles per row

@@ -1,3 +1,10 @@
+1.8.07
+- Neu: "Grafik auswaehlen" zeigt Vorschaubilder als Kacheln statt einer Textliste mit "Onlinegrafik"
+- Neu: Auswahlfenster zeigen Bilder neben den Eintraegen, wenn Kodi welche mitliefert (z. B. Poster, Fanart und Clearlogo bei "Grafik auswaehlen")
+- Neu: Dateiauswahl: Laufwerke, Ordner und Dateien haben ein Symbol
+- Aenderung: Lumen Konfiguration: Die Suche zeigt unter jedem Treffer den vollen Pfad (Kategorie > Reiter)
+- Fix: Auswahlfenster: Der Text langer Buttons wie "Artworktyp hinzufuegen" wurde abgeschnitten
+
 1.8.06
 - Neu: Bibliothek und Listen: Am ersten Eintrag geht es mit "Hoch" (waagerechte Reihen: "Links") ans Ende der Liste, am letzten Eintrag zurueck zum Anfang. Der erste Druck haelt an und zeigt den Hinweis "Nochmal druecken: zum Ende" bzw. "zum Anfang", der zweite springt; eine gehaltene Taste springt nicht. Die Buttons oben sind in waagerechten Reihen mit "Hoch" erreichbar, sonst mit "Links"
 - Neu: Lumen Konfiguration: eigener Menuepunkt "Leistung" mit Leistungsoptimierung und Titel pro Reihe
