@@ -1,3 +1,7 @@
+1.8.10
+- Fix: info view in the player: name and role of the actors ran over the edge of the highlight
+- Fix: info page of movies and TV shows: name and role of the actors now keep a distance to the edge of the highlight
+
 1.8.09
 - New: screenshot of the gear menu (view options) in the add-on info
 - Change: screenshots of the add-on info updated (header with gear and Aa button on the right, configuration with search and the Performance entry)

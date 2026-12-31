@@ -1,3 +1,7 @@
+1.8.10
+- Fix: Infoansicht im Player: Name und Rolle der Schauspieler liefen ueber den Rand der Markierung
+- Fix: Info-Seite von Filmen und Serien: Name und Rolle der Schauspieler haben jetzt Abstand zum Rand der Markierung
+
 1.8.09
 - Neu: Screenshot vom Zahnrad-Menue (Ansichtsoptionen) in der Add-on-Info
 - Aenderung: Screenshots der Add-on-Info aktualisiert (Kopfzeile mit Zahnrad und Aa-Button rechts, Konfiguration mit Suche und Menuepunkt Leistung)
