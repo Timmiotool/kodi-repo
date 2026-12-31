@@ -32,8 +32,11 @@ Dunkles Design, das deine Bibliothek in den Vordergrund stellt: große Cover, Fa
 | **Schauspieler & Filmografie** | Kurzbiografie, weitere Titel aus deiner Bibliothek und die Filmografie aus dem Internet (TMDb oder Wikidata/Wikipedia) |
 | **Fünf Player** | Fünf Stile für Video, Live-TV und Musik – von klassisch bis Profi, mit Clearlogo, Endzeit und Kapitelinfo |
 | **Nächste Folge** | Am Ende einer Folge bietet ein Countdown die nächste an – in sechs Designs |
+| **Zahnrad in den Ansichten** | Alle, nicht gesehene oder gesehene Titel, Filter, Suchen, Bibliothek aktualisieren, Wiedergabeliste und Partymodus – je nach Liste |
+| **Verwalten auf der Startseite** | Titel, Filmreihe oder Grafik eines Titels direkt aus dem Kontextmenü ändern |
+| **Leistungsprofile** | Maximales Tempo, Ausgewogen oder Volle Optik – mit einem Klick an das Gerät angepasst |
 | **Info-Chips** | Codec, Auflösung, Ton, Sprachen, Bewertung und mehr als aufgeräumte Chips mit Symbolen |
-| **Lumen Konfiguration** | Alle Optionen in Gruppen, jede mit kurzer Beschreibung direkt darunter |
+| **Lumen Konfiguration** | Alle Optionen in Gruppen, jede mit kurzer Beschreibung direkt darunter, dazu eine Suche mit Sprung zur Option |
 | **35 Sprachen** | Der Skin spricht deine Sprache |
 
 ---
@@ -96,8 +99,11 @@ A dark design that puts your library centre stage: large posters, fanart and cle
 - **Actor info & filmography**: short biography, more titles from your library and the filmography from the web (TMDb or Wikidata/Wikipedia)
 - **Five players** for video, live TV and music – from classic to pro, with clear logo, end time and chapter info
 - **Up next** countdown at the end of an episode – in six designs
+- **Gear button in the views**: all, unwatched or watched, filter, search, update library, playlist and party mode – depending on the list
+- **Manage on the home screen**: change title, movie set or artwork right from the context menu
+- **Performance profiles**: Maximum speed, Balanced or Full visuals – adapted to your device with one click
 - **Info chips** for codec, resolution, audio, languages and rating
-- **Lumen settings** grouped, each with a short description
+- **Lumen settings** grouped, each with a short description, plus a search that jumps to the option
 - **35 languages**
 
 ### Installation

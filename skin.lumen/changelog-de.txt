@@ -1,3 +1,14 @@
+1.8.09
+- Neu: Screenshot vom Zahnrad-Menue (Ansichtsoptionen) in der Add-on-Info
+- Aenderung: Screenshots der Add-on-Info aktualisiert (Kopfzeile mit Zahnrad und Aa-Button rechts, Konfiguration mit Suche und Menuepunkt Leistung)
+
+1.8.08
+- Neu: Zahnrad-Button oben rechts in Filmen, Serien, Musik (auch "Spalten"), Bildern und Add-on-Listen. Je nach Liste: Alle/Nicht gesehen/Gesehen, Filter, Filter loeschen, Suchen, Bibliothek aktualisieren, Wiedergabeliste, Partymodus, Diashow, Menue bearbeiten, Add-on-Einstellungen
+- Neu: Das Zahnrad leuchtet in der Akzentfarbe, wenn ein Filter aktiv ist oder nicht alle Videos angezeigt werden
+- Neu: Musikansicht "Spalten": Filter fuer die Interpreten
+- Neu: Startseite: "Verwalten ..." im Kontextmenue von Filmen, Serien, Staffeln, Folgen, Filmreihen und Musikvideos (Titel, Sortierungstitel, Link zur Serie, Filmreihe, Grafik auswaehlen, Aus Bibliothek entfernen; je nach Medium)
+- Aenderung: Der Buchstaben-Button (Aa) sitzt in allen Ansichten rechts, in Listen mit Zahnrad direkt daneben
+
 1.8.07
 - Neu: "Grafik auswaehlen" zeigt Vorschaubilder als Kacheln statt einer Textliste mit "Onlinegrafik"
 - Neu: Auswahlfenster zeigen Bilder neben den Eintraegen, wenn Kodi welche mitliefert (z. B. Poster, Fanart und Clearlogo bei "Grafik auswaehlen")

@@ -1,3 +1,14 @@
+1.8.09
+- New: screenshot of the gear menu (view options) in the add-on info
+- Change: screenshots of the add-on info updated (header with gear and Aa button on the right, configuration with search and the Performance entry)
+
+1.8.08
+- New: gear button at the top right in movies, TV shows, music (also "Columns"), pictures and add-on lists. Depending on the list: all/unwatched/watched, filter, remove filter, search, update library, playlist, party mode, slideshow, edit nodes, add-on settings
+- New: the gear lights up in the accent colour while a filter is active or not all videos are shown
+- New: music view "Columns": filter for the artists
+- New: home screen: "Manage..." in the context menu of movies, TV shows, seasons, episodes, movie sets and music videos (title, sort title, link to TV show, movie set, choose art, remove from library; depending on the item)
+- Change: the letter button (Aa) is on the right in all views, next to the gear where there is one
+
 1.8.07
 - New: "Choose art" shows thumbnails as tiles instead of a text list with "Remote art"
 - New: selection dialogs show pictures next to the entries if Kodi provides them (e.g. poster, fanart and clearlogo in "Choose art")
