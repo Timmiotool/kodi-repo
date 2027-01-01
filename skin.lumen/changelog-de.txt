@@ -1,3 +1,7 @@
+1.8.12
+- Aenderung: Der Sprung ans andere Listenende (mit Hinweis "Nochmal druecken") greift erst bei Listen ab 3 Bildschirmseiten. In kuerzeren Listen bleibt die Markierung am Ende stehen
+- Aenderung: In kuerzeren Listen fuehrt "Hoch" am ersten Eintrag direkt zu den Buttons oben
+
 1.8.11
 - Fix: Serien-Infoseite (Stream): Nach mehreren geschauten Folgen stand im Button noch die zuerst gestartete Folge. Nach dem Ende der Wiedergabe wird jetzt die aktuelle Folge angeboten (fortsetzen oder naechste Folge abspielen)
 - Fix: Serien-Infoseite (Stream): Eine nur kurz angespielte Folge wird wieder angeboten statt der naechsten

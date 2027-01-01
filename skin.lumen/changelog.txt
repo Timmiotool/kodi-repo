@@ -1,3 +1,7 @@
+1.8.12
+- Change: the jump to the other end of a list (with the hint "Press again") only works in lists of at least 3 screen pages. In shorter lists the focus simply stays at the end
+- Change: in shorter lists "up" on the first entry leads directly to the buttons at the top
+
 1.8.11
 - Fix: series info page (Stream): after watching several episodes the button still showed the episode started first. After the playback it now offers the current episode (resume or play the next one)
 - Fix: series info page (Stream): an episode that was only started briefly is offered again instead of the next one
