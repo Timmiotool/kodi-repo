@@ -1,3 +1,10 @@
+1.8.11
+- Fix: Serien-Infoseite (Stream): Nach mehreren geschauten Folgen stand im Button noch die zuerst gestartete Folge. Nach dem Ende der Wiedergabe wird jetzt die aktuelle Folge angeboten (fortsetzen oder naechste Folge abspielen)
+- Fix: Serien-Infoseite (Stream): Eine nur kurz angespielte Folge wird wieder angeboten statt der naechsten
+- Fix: Folgenlisten: Geht die Wiedergabe in der naechsten Staffel weiter, oeffnet sich danach diese Staffel mit der zuletzt gelaufenen Folge
+- Fix: Startseite: Nach mehreren Folgen springt die Markierung auf die zuletzt gelaufene Folge, wenn sie in der Reihe steht
+- Fix: Dauert der Wechsel zur naechsten Folge laenger (z. B. NAS), findet die Ansicht danach trotzdem die zuletzt gelaufene Folge
+
 1.8.10
 - Fix: Infoansicht im Player: Name und Rolle der Schauspieler liefen ueber den Rand der Markierung
 - Fix: Info-Seite von Filmen und Serien: Name und Rolle der Schauspieler haben jetzt Abstand zum Rand der Markierung

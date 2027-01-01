@@ -1,3 +1,10 @@
+1.8.11
+- Fix: series info page (Stream): after watching several episodes the button still showed the episode started first. After the playback it now offers the current episode (resume or play the next one)
+- Fix: series info page (Stream): an episode that was only started briefly is offered again instead of the next one
+- Fix: episode lists: if the playback goes on into the next season, that season opens afterwards with the episode played last
+- Fix: home screen: after several episodes the focus moves to the episode played last, if the row contains it
+- Fix: if the change to the next episode takes longer (e.g. NAS), the view still finds the episode played last afterwards
+
 1.8.10
 - Fix: info view in the player: name and role of the actors ran over the edge of the highlight
 - Fix: info page of movies and TV shows: name and role of the actors now keep a distance to the edge of the highlight
