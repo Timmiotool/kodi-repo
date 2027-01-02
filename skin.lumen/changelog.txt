@@ -1,3 +1,9 @@
+1.8.14
+- New: when a movie or an episode is started from the info view, the info view opens again after the playback (after several episodes that of the episode played last)
+- New: option "Info view: open again after playback" (Information & marks > Views), default: on
+- Change: Stream info page: "Manage..." opens the whole context menu (resume, play from beginning, play next, queue, information, watched/unwatched, reset position, favourites, manage)
+- Fix: series info page (Stream): if all episodes were marked as watched at once, episode 1 is offered again instead of one in the middle
+
 1.8.13
 - New: Stream info page of movies and series: entry "Manage..." like in the context menu of the home screen (title, sort title, link to TV show, movie set, choose art, remove from library)
 - Change: Stream info page: the entries are a little closer together so that all of them fit above the chips

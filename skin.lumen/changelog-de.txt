@@ -1,3 +1,9 @@
+1.8.14
+- Neu: Wird ein Film oder eine Folge aus der Info-Ansicht gestartet, oeffnet sich die Info-Ansicht nach der Wiedergabe wieder (nach mehreren Folgen die der zuletzt gelaufenen)
+- Neu: Option "Info-Ansicht: nach der Wiedergabe wieder oeffnen" (Informationen & Markierungen > Ansichten), Voreinstellung: an
+- Aenderung: Stream-Infoseite: "Verwalten ..." oeffnet das ganze Kontextmenue (fortsetzen, von Anfang an, als Naechstes, Wiedergabeliste, Informationen, gesehen/ungesehen, Position zuruecksetzen, Favoriten, Verwalten)
+- Fix: Serien-Infoseite (Stream): Sind alle Folgen auf einmal als gesehen markiert, wird wieder Folge 1 angeboten statt einer Folge mittendrin
+
 1.8.13
 - Neu: Stream-Infoseite von Filmen und Serien: Eintrag "Verwalten ..." wie im Kontextmenue der Startseite (Titel, Sortierungstitel, Link zur Serie, Filmreihe, Grafik auswaehlen, aus Bibliothek entfernen)
 - Aenderung: Stream-Infoseite: Die Eintraege stehen etwas enger, damit alle ueber die Chips passen
