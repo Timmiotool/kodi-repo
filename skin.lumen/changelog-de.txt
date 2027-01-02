@@ -1,3 +1,8 @@
+1.8.13
+- Neu: Stream-Infoseite von Filmen und Serien: Eintrag "Verwalten ..." wie im Kontextmenue der Startseite (Titel, Sortierungstitel, Link zur Serie, Filmreihe, Grafik auswaehlen, aus Bibliothek entfernen)
+- Aenderung: Stream-Infoseite: Die Eintraege stehen etwas enger, damit alle ueber die Chips passen
+- Fix: Verwalten > Grafik auswaehlen: Die Startseite wurde schon neu geladen, waehrend die Auswahl noch offen war
+
 1.8.12
 - Aenderung: Der Sprung ans andere Listenende (mit Hinweis "Nochmal druecken") greift erst bei Listen ab 3 Bildschirmseiten. In kuerzeren Listen bleibt die Markierung am Ende stehen
 - Aenderung: In kuerzeren Listen fuehrt "Hoch" am ersten Eintrag direkt zu den Buttons oben

@@ -1,3 +1,8 @@
+1.8.13
+- New: Stream info page of movies and series: entry "Manage..." like in the context menu of the home screen (title, sort title, link to TV show, movie set, choose art, remove from library)
+- Change: Stream info page: the entries are a little closer together so that all of them fit above the chips
+- Fix: Manage > Choose art: the home screen was already reloaded while the selection was still open
+
 1.8.12
 - Change: the jump to the other end of a list (with the hint "Press again") only works in lists of at least 3 screen pages. In shorter lists the focus simply stays at the end
 - Change: in shorter lists "up" on the first entry leads directly to the buttons at the top
